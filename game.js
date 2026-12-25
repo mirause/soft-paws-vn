@@ -89,125 +89,125 @@ const story = {
     chapter: "序章",
     bg: "throne",
     speaker: "旁白",
-    text: "圣历一七四年，灭国战争结束后的第三十日。北境大将军凯旋而归。他没有献上敌国国王的首级，只让四名披甲侍卫抬进来一只金丝笼。",
+    text: "聖歷一七四年，滅國戰爭結束後的第三十日。北境大將軍凱旋而歸。他沒有獻上敵國國王的首級，只讓四名披甲侍衛抬進來一隻金絲籠。",
     next: "general_gift",
   },
   general_gift: {
-    speaker: "大将军",
-    text: "陛下，臣在猫族王宫废墟里找到了她。火烧过三重殿门，偏偏这只笼子完好无损。臣不敢擅自处置，布偶猫族最后的王室血脉，如今交由陛下裁断。",
+    speaker: "大將軍",
+    text: "陛下，臣在貓族王宮廢墟裡找到了她。火燒過三重殿門，偏偏這隻籠子完好無損。臣不敢擅自處置，布偶貓族最後的王室血脈，如今交由陛下裁斷。",
     next: "throne_gift_cg",
   },
   throne_gift_cg: {
     cg: "throneGift",
     cgMotion: "throneGift",
     speaker: "旁白",
-    text: "铁甲的影子伏在台阶下，笼中浅杏色的毛发被殿顶冷光照亮。众臣把那当作战利品，塞德里克却先看见了她没有求饶的眼睛。",
+    text: "鐵甲的影子伏在臺階下，籠中淺杏色的毛髮被殿頂冷光照亮。眾臣把那當作戰利品，塞德裡克卻先看見了她沒有求饒的眼睛。",
     next: "cat_intro_cg",
   },
   cat_intro_cg: {
     cg: "catIntro",
     cgMotion: "catIntro",
     speaker: "旁白",
-    text: "笼门后的蓝眼睛抬了起来。宠物不会用那样的目光看人。她隔着金丝笼审视王座，像在把新敌人的呼吸、手指和每一次停顿都记进心里。",
+    text: "籠門後的藍眼睛抬了起來。寵物不會用那樣的目光看人。她隔著金絲籠審視王座，像在把新敵人的呼吸、手指和每一次停頓都記進心裡。",
     next: "cat_reveal",
   },
   cat_reveal: {
     sprite: "cat",
     speaker: "旁白",
-    text: "金丝笼被抬上殿来。笼中蜷缩着一只布偶猫，蓝宝石般的眼睛藏在蓬松浅杏色长毛下，耳尖和尾尖带着深褐色斑纹。",
+    text: "金絲籠被抬上殿來。籠中蜷縮著一隻布偶貓，藍寶石般的眼睛藏在蓬鬆淺杏色長毛下，耳尖和尾尖帶著深褐色斑紋。",
     next: "cedric_first_line",
   },
   cedric_first_line: {
-    speaker: "塞德里克",
-    text: "长得倒是不错。可惜满殿的人只看得见毛色和血统。把笼子留下，软垫换新的，水也换温的。至于她听不听得懂，朕以后慢慢确认。",
+    speaker: "塞德裡克",
+    text: "長得倒是不錯。可惜滿殿的人只看得見毛色和血統。把籠子留下，軟墊換新的，水也換溫的。至於她聽不聽得懂，朕以後慢慢確認。",
     next: "inner_observe",
   },
   inner_observe: {
-    speaker: "塞德里克",
-    text: "她在发抖，爪尖却没有缩回去。怕到极点的活物会先找出口，她先盯住我的喉咙。好，很好，满殿的人都把她当猫，只有她自己还记得该恨谁。",
+    speaker: "塞德裡克",
+    text: "她在發抖，爪尖卻沒有縮回去。怕到極點的活物會先找出口，她先盯住我的喉嚨。好，很好，滿殿的人都把她當貓，只有她自己還記得該恨誰。",
     next: "opening_image",
   },
   opening_image: {
     speaker: "旁白",
-    text: "王座厅的欢呼声像潮水一样涌来。塞德里克坐在最高处，年轻得几乎不该拥有这座阴冷的宫殿，也冷静得几乎不像一个刚赢下战争的人。",
+    text: "王座廳的歡呼聲像潮水一樣湧來。塞德裡克坐在最高處，年輕得幾乎不該擁有這座陰冷的宮殿，也冷靜得幾乎不像一個剛贏下戰爭的人。",
     next: "cedric_mask",
   },
   cedric_mask: {
-    speaker: "塞德里克",
-    text: "胜利只会让所有人开始计算下一次背叛的日子。庆功酒还没凉，新的刀已经在袖口里找位置了。",
+    speaker: "塞德裡克",
+    text: "勝利只會讓所有人開始計算下一次背叛的日子。慶功酒還沒涼，新的刀已經在袖口裡找位置了。",
     next: "minister_execute",
   },
   minister_execute: {
     speaker: "大臣",
-    text: "陛下，猫族残部尚有俘虏。留着他们，北境军心难安；放他们修桥，百姓又会说王室心软。依臣看，今夜处决，明日朝会便少一桩麻烦。",
+    text: "陛下，貓族殘部尚有俘虜。留著他們，北境軍心難安；放他們修橋，百姓又會說王室心軟。依臣看，今夜處決，明日朝會便少一樁麻煩。",
     next: "theme_stated",
   },
   theme_stated: {
-    speaker: "老书记官",
-    text: "陛下，笼子只能拦身体。人若还愿意等待，总会在锁孔里听见风声。先王当年也爱说麻烦要快刀斩断，可宫里留下的旧伤，哪一道是刀能治好的？",
+    speaker: "老書記官",
+    text: "陛下，籠子只能攔身體。人若還願意等待，總會在鎖孔裡聽見風聲。先王當年也愛說麻煩要快刀斬斷，可宮裡留下的舊傷，哪一道是刀能治好的？",
     next: "cedric_lie",
   },
   cedric_lie: {
-    speaker: "塞德里克",
-    text: "我没有反驳。十六岁以后，我就把这些话收进抽屉最深处。王座下面没有童话，只有账本、军报和一群等着看你露怯的人。爱太贵，恐惧便宜得多。",
+    speaker: "塞德裡克",
+    text: "我沒有反駁。十六歲以後，我就把這些話收進抽屜最深處。王座下面沒有童話，只有帳本、軍報和一群等著看你露怯的人。愛太貴，恐懼便宜得多。",
     next: "spare_prisoners",
   },
   spare_prisoners: {
-    speaker: "塞德里克",
-    text: "俘虏押去北门营地，给药，给热汤。明日让他们修桥。谁敢偷懒，按军法；谁敢私刑，也按军法。",
+    speaker: "塞德裡克",
+    text: "俘虜押去北門營地，給藥，給熱湯。明日讓他們修橋。誰敢偷懶，按軍法；誰敢私刑，也按軍法。",
     next: "spare_prisoners_reason",
   },
   spare_prisoners_reason: {
-    speaker: "塞德里克",
-    text: "死人不会缴税，也不会告诉我猫族王宫那晚究竟少了哪几道术式。",
+    speaker: "塞德裡克",
+    text: "死人不會繳稅，也不會告訴我貓族王宮那晚究竟少了哪幾道術式。",
     next: "court_reacts",
   },
   court_reacts: {
     speaker: "旁白",
-    text: "群臣的笑声停了一瞬。有人以为这是仁慈，有人听出了算计。笼中的猫终于抬眼看了他一下，又立刻低下头。",
+    text: "群臣的笑聲停了一瞬。有人以為這是仁慈，有人聽出了算計。籠中的貓終於抬眼看了他一下，又立刻低下頭。",
     next: "injured_paw",
   },
   injured_paw: {
     speaker: "旁白",
-    text: "她前爪内侧有一道很细的血痕，被长毛遮住。抬笼的侍从没有看见，献宝的大将军没有看见，满殿大臣也没有看见。",
+    text: "她前爪內側有一道很細的血痕，被長毛遮住。抬籠的侍從沒有看見，獻寶的大將軍沒有看見，滿殿大臣也沒有看見。",
     next: "soft_order",
   },
   soft_order: {
-    speaker: "塞德里克",
-    text: "换软垫。让兽医在寝宫外候着，不准进来。若有人问，就说我不想我的战利品第一天就坏掉。",
+    speaker: "塞德裡克",
+    text: "換軟墊。讓獸醫在寢宮外候著，不準進來。若有人問，就說我不想我的戰利品第一天就壞掉。",
     next: "soft_order_cg",
   },
   soft_order_cg: {
     cg: "softOrder",
     cgMotion: "softOrder",
     speaker: "旁白",
-    text: "侍女换下沾着血丝的软垫时，殿中无人敢抬头。塞德里克的语气冷得像判词，手指却在扶手上停了一拍，避开了猫受伤的前爪。",
+    text: "侍女換下沾著血絲的軟墊時，殿中無人敢抬頭。塞德裡克的語氣冷得像判詞，手指卻在扶手上停了一拍，避開了貓受傷的前爪。",
     next: "mask_cost",
   },
   mask_cost: {
     speaker: "旁白",
-    text: "这句话残忍得刚好合乎王的身份。只有笼中那双蓝眼睛轻轻一颤，像是第一次意识到，这个年轻国王的残酷也许有两层皮。",
+    text: "這句話殘忍得剛好合乎王的身份。只有籠中那雙藍眼睛輕輕一顫，像是第一次意識到，這個年輕國王的殘酷也許有兩層皮。",
     next: "choice_throne",
   },
   choice_throne: {
     choices: [
       {
         label: "回到王座",
-        hint: "让这场献礼结束",
+        hint: "讓這場獻禮結束",
         effects: {},
         next: "bedroom_night",
       },
       {
         label: "再看她一眼",
-        hint: "确认那道目光",
+        hint: "確認那道目光",
         effects: { observation: 1 },
         next: "observed_light",
       },
     ],
   },
   observed_light: {
-    speaker: "塞德里克",
-    text: "刚才那一瞬间，她的眼睛里有光。猫会躲，野兽会咬；她在判断。那是人才有的眼神。",
+    speaker: "塞德裡克",
+    text: "剛才那一瞬間，她的眼睛裡有光。貓會躲，野獸會咬；她在判斷。那是人才有的眼神。",
     next: "bedroom_night",
   },
   bedroom_night: {
@@ -217,62 +217,62 @@ const story = {
     cg: "openCage",
     cgMotion: "openCage",
     speaker: "旁白",
-    text: "当夜，金丝笼被摆在国王寝宫一角。按照惯例，兽族战俘应当关在笼中，但塞德里克下令打开了笼门。",
+    text: "當夜，金絲籠被擺在國王寢宮一角。按照慣例，獸族戰俘應當關在籠中，但塞德裡克下令打開了籠門。",
     next: "bedroom_call",
   },
   bedroom_call: {
-    speaker: "塞德里克",
-    text: "出来。门已经开了，别逼我像个无聊的暴君一样对一只猫宣布恩典。我不喜欢笼中鸟，也不喜欢把自己寝宫弄得像战俘营。",
+    speaker: "塞德裡克",
+    text: "出來。門已經開了，別逼我像個無聊的暴君一樣對一隻貓宣布恩典。我不喜歡籠中鳥，也不喜歡把自己寢宮弄得像戰俘營。",
     next: "cat_out",
   },
   cat_out: {
     speaker: "旁白",
-    text: "猫从笼中慢慢走出，每一步都带着戒备。她在壁炉前蜷成一团，尾巴盖住鼻子。",
+    text: "貓從籠中慢慢走出，每一步都帶著戒備。她在壁爐前蜷成一團，尾巴蓋住鼻子。",
     next: "cat_understands",
   },
   cat_understands: {
-    speaker: "塞德里克",
-    text: "你听得懂我说话，对吧？别急着装傻。刚才我说“门”的时候，你先看门闩；我说“兽医”的时候，你把受伤的爪子藏起来。普通猫没有这么会演。",
+    speaker: "塞德裡克",
+    text: "你聽得懂我說話，對吧？別急著裝傻。剛才我說「門」的時候，你先看門閂；我說「獸醫」的時候，你把受傷的爪子藏起來。普通貓沒有這麼會演。",
     next: "ear_twitch",
   },
   ear_twitch: {
     speaker: "旁白",
-    text: "猫的耳朵猛地动了一下。黑暗中，壁炉火光映在她的蓝色眼睛里，像两颗燃烧的宝石。",
+    text: "貓的耳朵猛地動了一下。黑暗中，壁爐火光映在她的藍色眼睛裡，像兩顆燃燒的寶石。",
     next: "bedroom_end",
   },
   bedroom_end: {
-    speaker: "塞德里克",
-    text: "晚安，小猫。做个好梦，如果猫会做梦的话。梦里要是想咬死我，记得排队，宫里想做这件事的人不少。",
+    speaker: "塞德裡克",
+    text: "晚安，小貓。做個好夢，如果貓會做夢的話。夢裡要是想咬死我，記得排隊，宮裡想做這件事的人不少。",
     next: "night_scratch",
   },
   night_scratch: {
     speaker: "旁白",
-    text: "几秒后，黑暗中传来极轻的脚步声。她没有慌乱冲向门口，每一步落下前都先试探地砖的重量。",
+    text: "幾秒後，黑暗中傳來極輕的腳步聲。她沒有慌亂衝向門口，每一步落下前都先試探地磚的重量。",
     next: "cedric_awake",
   },
   cedric_awake: {
-    speaker: "塞德里克",
-    text: "我没有睁眼。猎物若以为猎人睡着，才会露出真正的路线。",
+    speaker: "塞德裡克",
+    text: "我沒有睜眼。獵物若以為獵人睡著，才會露出真正的路線。",
     next: "cat_checks_door",
   },
   cat_checks_door: {
     speaker: "旁白",
-    text: "她绕开门口，先到了书桌前。爪子拨开一卷边境地图，停在猫族旧王都的位置。",
+    text: "她繞開門口，先到了書桌前。爪子撥開一卷邊境地圖，停在貓族舊王都的位置。",
     next: "cedric_wound",
   },
   cedric_wound: {
-    speaker: "塞德里克",
-    text: "那座城的火，账不该全算在我头上。至少，那夜有几份战报被人改得太干净。",
+    speaker: "塞德裡克",
+    text: "那座城的火，帳不該全算在我頭上。至少，那夜有幾份戰報被人改得太乾淨。",
     next: "ring_memory",
   },
   ring_memory: {
     speaker: "旁白",
-    text: "他指尖碰到枕下的旧银戒。那是先王留下的遗物，也是他至今不愿给任何人看的弱点。王冠太重，重到每个人都默认他没有伤口。",
+    text: "他指尖碰到枕下的舊銀戒。那是先王留下的遺物，也是他至今不願給任何人看的弱點。王冠太重，重到每個人都預設他沒有傷口。",
     next: "cat_returns",
   },
   cat_returns: {
     speaker: "旁白",
-    text: "天亮前，她无声地回到床边。没有偷走地图，也没有碰那枚戒指，只在桌角留下一缕浅杏色长毛。",
+    text: "天亮前，她無聲地回到床邊。沒有偷走地圖，也沒有碰那枚戒指，只在桌角留下一縷淺杏色長毛。",
     next: "morning",
   },
   morning: {
@@ -280,69 +280,69 @@ const story = {
     bg: "bed",
     sprite: "cat",
     speaker: "旁白",
-    text: "晨光洒入寝宫。塞德里克从床上坐起，发现猫正趴在他胸口，蜷成一个毛茸茸的圆团。",
+    text: "晨光灑入寢宮。塞德裡克從床上坐起，發現貓正趴在他胸口，蜷成一個毛茸茸的圓團。",
     next: "morning_line",
   },
   morning_line: {
-    speaker: "塞德里克",
-    text: "你什么时候跑上来的？胆子不小。",
+    speaker: "塞德裡克",
+    text: "你什麼時候跑上來的？膽子不小。",
     next: "morning_paw",
   },
   morning_paw: {
     speaker: "旁白",
-    text: "猫缓缓睁眼，先看他的脸，再看他枕边的银戒。她没有碰，只把受伤的前爪藏进胸前长毛里。",
+    text: "貓緩緩睜眼，先看他的臉，再看他枕邊的銀戒。她沒有碰，只把受傷的前爪藏進胸前長毛裡。",
     next: "breakfast_cg",
   },
   breakfast_cg: {
     cg: "morningBreakfast",
     cgMotion: "morningBreakfast",
     speaker: "旁白",
-    text: "晨光落在银盘和白瓷碗上，鱼汤的热气慢慢升起。寝宫里第一次像一个可以吃早饭的地方，冷硬的囚室气味淡了下去。",
+    text: "晨光落在銀盤和白瓷碗上，魚湯的熱氣慢慢升起。寢宮裡第一次像一個可以吃早飯的地方，冷硬的囚室氣味淡了下去。",
     next: "breakfast_arrives",
   },
   breakfast_arrives: {
     speaker: "侍女",
-    text: "陛下，早膳送到了。御厨按您的吩咐，鱼汤没有放辛香料，奶酪也换成了温的。奴婢已经交代过外间，谁也不许多看这只猫一眼。",
+    text: "陛下，早膳送到了。御廚按您的吩咐，魚湯沒有放辛香料，奶酪也換成了溫的。奴婢已經交代過外間，誰也不許多看這隻貓一眼。",
     next: "cat_surprised",
   },
   cat_surprised: {
     speaker: "旁白",
-    text: "安塔莉亚的耳尖动了一下。那一瞬间，她像是忘了自己该装成没有灵智的宠物。",
+    text: "安塔莉亞的耳尖動了一下。那一瞬間，她像是忘了自己該裝成沒有靈智的寵物。",
     next: "cedric_excuse",
   },
   cedric_excuse: {
-    speaker: "塞德里克",
-    text: "别误会。朕只是讨厌麻烦。战利品病了，御医要写折子，大臣要讲体统。",
+    speaker: "塞德裡克",
+    text: "別誤會。朕只是討厭麻煩。戰利品病了，御醫要寫摺子，大臣要講體統。",
     next: "cedric_excuse_b",
   },
   cedric_excuse_b: {
-    speaker: "塞德里克",
-    text: "你若真想报复我，至少先活到能开口骂人的时候。",
+    speaker: "塞德裡克",
+    text: "你若真想報復我，至少先活到能開口罵人的時候。",
     next: "cat_first_soften",
   },
   cat_first_soften: {
     speaker: "旁白",
-    text: "她低头舔了舔爪尖，没有回应。可那条一直紧绷的尾巴，终于不再像弓弦一样僵硬。",
+    text: "她低頭舔了舔爪尖，沒有回應。可那條一直緊繃的尾巴，終於不再像弓弦一樣僵硬。",
     next: "choice_morning",
   },
   choice_morning: {
     choices: [
       {
-        label: "伸手试探",
-        hint: "试试她的底线",
+        label: "伸手試探",
+        hint: "試試她的底線",
         effects: { closeness: 2 },
         next: "touch_cat",
       },
       {
-        label: "传早膳来",
-        hint: "把体面留在桌上",
+        label: "傳早膳來",
+        hint: "把體面留在桌上",
         effects: { closeness: -1 },
         flags: { cold: true },
         next: "ignore_cat",
       },
       {
-        label: "逗她开口",
-        hint: "看她会不会失手",
+        label: "逗她開口",
+        hint: "看她會不會失手",
         effects: { closeness: 5, observation: 1 },
         flags: { teaser: true },
         next: "teaser_cat",
@@ -351,64 +351,64 @@ const story = {
   },
   touch_cat: {
     speaker: "旁白",
-    text: "她没有立刻躲开，只用尾巴挡住自己的脸。那点默许藏得很深，像被她自己也嫌弃。",
+    text: "她沒有立刻躲開，只用尾巴擋住自己的臉。那點默許藏得很深，像被她自己也嫌棄。",
     next: "breakfast_result",
   },
   ignore_cat: {
     speaker: "旁白",
-    text: "她蹲在窗台上梳理毛发，蓝眼睛偶尔扫过来，像在确认你到底是真冷漠，还是另有打算。",
+    text: "她蹲在窗臺上梳理毛髮，藍眼睛偶爾掃過來，像在確認你到底是真冷漠，還是另有打算。",
     next: "breakfast_result",
   },
   teaser_cat: {
     speaker: "旁白",
-    text: "黑檀木杆，银色丝线，末端缀着羽毛和铃铛。猫的耳朵瞬间竖直，瞳孔微微放大，却硬是别过脸去。",
+    text: "黑檀木桿，銀色絲線，末端綴著羽毛和鈴鐺。貓的耳朵瞬間豎直，瞳孔微微放大，卻硬是別過臉去。",
     next: "teaser_line",
   },
   teaser_line: {
-    speaker: "塞德里克",
-    text: "啧，耳朵都竖成这样了，还要装作不在乎。行，有骨气。朕今天心情好，可以假装没看见你刚才往前挪了半寸。",
+    speaker: "塞德裡克",
+    text: "嘖，耳朵都豎成這樣了，還要裝作不在乎。行，有骨氣。朕今天心情好，可以假裝沒看見你剛才往前挪了半寸。",
     next: "breakfast_result",
   },
   breakfast_result: {
     speaker: "旁白",
-    text: "早膳后，她绕开笼子，选了离书桌最近的地毯趴下。距离仍远，可那已经是愿意听见他说话的位置。",
+    text: "早膳後，她繞開籠子，選了離書桌最近的地毯趴下。距離仍遠，可那已經是願意聽見他說話的位置。",
     next: "save_the_cat",
   },
   save_the_cat: {
     cg: "saveCat",
     cgMotion: "saveCat",
     speaker: "旁白",
-    text: "午后，王宫花园传来侍从的呵斥。一只从战俘营跑来的灰白小猫被逼到喷泉边，浑身湿透，爪子还勾着半块发硬的面包。",
+    text: "午後，王宮花園傳來侍從的呵斥。一隻從戰俘營跑來的灰白小貓被逼到噴泉邊，渾身溼透，爪子還勾著半塊發硬的麵包。",
     next: "servant_raise_hand",
   },
   servant_raise_hand: {
-    speaker: "侍从",
-    text: "陛下，这种野东西会弄脏花园。它还从战俘营偷了面包，若让管事看见，属下也要挨罚。属下这就把它带走，绝不会让它再惊扰您。",
+    speaker: "侍從",
+    text: "陛下，這種野東西會弄髒花園。它還從戰俘營偷了麵包，若讓管事看見，屬下也要挨罰。屬下這就把它帶走，絕不會讓它再驚擾您。",
     next: "cedric_save_cat",
   },
   cedric_save_cat: {
-    speaker: "塞德里克",
-    text: "处理？北门营地今天缺一个会抓老鼠的。把它擦干，送过去。",
+    speaker: "塞德裡克",
+    text: "處理？北門營地今天缺一個會抓老鼠的。把它擦乾，送過去。",
     next: "cedric_save_cat_b",
   },
   cedric_save_cat_b: {
-    speaker: "塞德里克",
-    text: "再让厨房多煮一锅鱼汤。若有人问起，告诉他，朕讨厌浪费能活下来的东西。",
+    speaker: "塞德裡克",
+    text: "再讓廚房多煮一鍋魚湯。若有人問起，告訴他，朕討厭浪費能活下來的東西。",
     next: "antalia_watches",
   },
   antalia_watches: {
     speaker: "旁白",
-    text: "安塔莉亚站在窗台阴影里看着这一幕。她明明还是猫的模样，眼神却像一个失去国家的人，第一次看见敌人没有踩碎一件小小的东西。",
+    text: "安塔莉亞站在窗臺陰影裡看著這一幕。她明明還是貓的模樣，眼神卻像一個失去國家的人，第一次看見敵人沒有踩碎一件小小的東西。",
     next: "cedric_need",
   },
   cedric_need: {
-    speaker: "塞德里克",
-    text: "我不救猫。我只是不喜欢无意义的损耗。",
+    speaker: "塞德裡克",
+    text: "我不救貓。我只是不喜歡無意義的損耗。",
     next: "antalia_silent_answer",
   },
   antalia_silent_answer: {
     speaker: "旁白",
-    text: "她没有拆穿他，只在经过他脚边时，用尾巴尖很轻地扫了一下他的靴面。像一句不情愿的：我看见了。",
+    text: "她沒有拆穿他，只在經過他腳邊時，用尾巴尖很輕地掃了一下他的靴面。像一句不情願的：我看見了。",
     next: "council",
   },
   council: {
@@ -416,306 +416,306 @@ const story = {
     bg: "council",
     sprite: "cat",
     speaker: "旁白",
-    text: "议事厅里，大臣们为边境粮草争吵不休。塞德里克坐在主位，一只手撑着下巴，另一只手放在膝盖上。",
+    text: "議事廳裡，大臣們為邊境糧草爭吵不休。塞德裡克坐在主位，一隻手撐著下巴，另一隻手放在膝蓋上。",
     next: "minister_cat",
   },
   minister_cat: {
     speaker: "大臣",
-    text: "陛下！议事厅乃国政重地，带着兽族玩物入席，外臣若听见，只会以为我国朝纲散乱。边境刚平，礼法更不能先乱。",
+    text: "陛下！議事廳乃國政重地，帶著獸族玩物入席，外臣若聽見，只會以為我國朝綱散亂。邊境剛平，禮法更不能先亂。",
     next: "quiet_reply",
   },
   quiet_reply: {
-    speaker: "塞德里克",
-    text: "她比你们安静多了。至少她不会把同一句“有失体统”换三种说法再讲一遍。继续，粮草的账还没算完。",
+    speaker: "塞德裡克",
+    text: "她比你們安靜多了。至少她不會把同一句「有失體統」換三種說法再講一遍。繼續，糧草的帳還沒算完。",
     next: "cat_pat",
   },
   cat_pat: {
     speaker: "旁白",
-    text: "猫似乎听懂了，尾巴轻轻拍了一下塞德里克的手背，然后闭上眼睛继续睡。",
+    text: "貓似乎聽懂了，尾巴輕輕拍了一下塞德裡克的手背，然後閉上眼睛繼續睡。",
     next: "council_info",
   },
   council_info: {
-    speaker: "塞德里克",
-    text: "这个动作不像猫会做的。更像是一个不耐烦的女孩子，在用肢体语言表达：闭嘴。",
+    speaker: "塞德裡克",
+    text: "這個動作不像貓會做的。更像是一個不耐煩的女孩子，在用肢體語言表達：閉嘴。",
     next: "grain_case",
   },
   grain_case: {
     speaker: "大臣",
-    text: "北境雪灾，粮草告急。若要救民，就得从南境抽粮；可南境刚被战火掏空。",
+    text: "北境雪災，糧草告急。若要救民，就得從南境抽糧；可南境剛被戰火掏空。",
     next: "grain_case_b",
   },
   grain_case_b: {
     speaker: "大臣",
-    text: "再抽一次，地方贵族会借题发难。陛下，无论拨不拨粮，都有人等着把罪名写到您头上。",
+    text: "再抽一次，地方貴族會借題發難。陛下，無論撥不撥糧，都有人等著把罪名寫到您頭上。",
     next: "cedric_hard_choice",
   },
   cedric_hard_choice: {
     speaker: "旁白",
-    text: "这是王最熟悉的题。无论选哪边，都有人会死；无论怎么解释，史书只会留下一句轻飘飘的昏聩或残忍。",
+    text: "這是王最熟悉的題。無論選哪邊，都有人會死；無論怎麼解釋，史書只會留下一句輕飄飄的昏聵或殘忍。",
     next: "cat_map_signal",
   },
   cat_map_signal: {
     cg: "councilSignal",
     cgMotion: "councilSignal",
     speaker: "旁白",
-    text: "膝上的猫忽然伸爪，按住地图上一条废弃水道。那条水道通向猫族旧仓，战报里说那里已经被烧成灰烬。",
+    text: "膝上的貓忽然伸爪，按住地圖上一條廢棄水道。那條水道通向貓族舊倉，戰報裡說那裡已經被燒成灰燼。",
     next: "cedric_reads_signal",
   },
   cedric_reads_signal: {
-    speaker: "塞德里克",
-    text: "北境军走水道。若旧仓还有粮，先救三座城；若没有，就把水道改成撤民路线。",
+    speaker: "塞德裡克",
+    text: "北境軍走水道。若舊倉還有糧，先救三座城；若沒有，就把水道改成撤民路線。",
     next: "cedric_reads_signal_b",
   },
   cedric_reads_signal_b: {
-    speaker: "塞德里克",
-    text: "传令的人别提这只猫。写成朕临时想起的旧战图，省得你们又争爪印合不合礼法。",
+    speaker: "塞德裡克",
+    text: "傳令的人別提這隻貓。寫成朕臨時想起的舊戰圖，省得你們又爭爪印合不合禮法。",
     next: "minister_mock",
   },
   minister_mock: {
     speaker: "大臣",
-    text: "陛下，这是那只猫碰出来的位置，怎能当真？朝堂决策若靠一只猫的爪子，史官明日就敢把臣等写成笑话。",
+    text: "陛下，這是那隻貓碰出來的位置，怎能當真？朝堂決策若靠一隻貓的爪子，史官明日就敢把臣等寫成笑話。",
     next: "cedric_public_shield",
   },
   cedric_public_shield: {
-    speaker: "塞德里克",
-    text: "所以功劳归我，错也归我。你们若连一条废水道都不敢查，明日就把官印交给她，至少她找位置比你们吵架快。",
+    speaker: "塞德裡克",
+    text: "所以功勞歸我，錯也歸我。你們若連一條廢水道都不敢查，明日就把官印交給她，至少她找位置比你們吵架快。",
     next: "cat_reaction_council",
   },
   cat_reaction_council: {
     speaker: "旁白",
-    text: "满厅寂静里，安塔莉亚低下头，假装自己只是在舔爪。但塞德里克感觉到，她的尾巴没有再离开他的手背。",
+    text: "滿廳寂靜裡，安塔莉亞低下頭，假裝自己只是在舔爪。但塞德裡克感覺到，她的尾巴沒有再離開他的手背。",
     next: "after_council",
   },
   after_council: {
     speaker: "旁白",
-    text: "散朝后，塞德里克独自回到寝宫。猫跟在三步之外，始终保持着能逃跑、也能听见他说话的距离。",
+    text: "散朝後，塞德裡克獨自回到寢宮。貓跟在三步之外，始終保持著能逃跑、也能聽見他說話的距離。",
     next: "cedric_confesses_little",
   },
   cedric_confesses_little: {
-    speaker: "塞德里克",
-    text: "我十五岁时，也被人关在这座宫殿里。我的笼子铺着红毯，门口站着礼官，外面的人见了还要下跪。可笼子大一点，并不会让夜里更暖。",
+    speaker: "塞德裡克",
+    text: "我十五歲時，也被人關在這座宮殿裡。我的籠子鋪著紅毯，門口站著禮官，外面的人見了還要下跪。可籠子大一點，並不會讓夜裡更暖。",
     next: "cat_listens",
   },
   cat_listens: {
     speaker: "旁白",
-    text: "她停住脚步。信任还远，同情也谈不上。可她听懂了笼子的形状，听懂了他为何把话说得那么轻。",
+    text: "她停住腳步。信任還遠，同情也談不上。可她聽懂了籠子的形狀，聽懂了他為何把話說得那麼輕。",
     next: "false_victory",
   },
   false_victory: {
     speaker: "旁白",
-    text: "傍晚，北境传来急报：水道确有旧仓，粮草足够三城撑过七日。朝臣赞颂国王英明，没人知道那是猫族公主给出的路。",
+    text: "傍晚，北境傳來急報：水道確有舊倉，糧草足夠三城撐過七日。朝臣讚頌國王英明，沒人知道那是貓族公主給出的路。",
     next: "cedric_reward",
   },
   cedric_reward: {
-    speaker: "塞德里克",
-    text: "今晚的鱼汤多放一份。理由？朕今日心情好。谁若问这份赏赐给谁，就说给那张旧地图，毕竟它比某些活人有用。",
+    speaker: "塞德裡克",
+    text: "今晚的魚湯多放一份。理由？朕今日心情好。誰若問這份賞賜給誰，就說給那張舊地圖，畢竟它比某些活人有用。",
     next: "antalia_almost_purr",
   },
   antalia_almost_purr: {
     speaker: "旁白",
-    text: "猫埋头喝汤，喉间差点滚出一声轻微的呼噜。她猛地停住，羞恼地抬眼看他，像是在警告他不准听见。",
+    text: "貓埋頭喝湯，喉間差點滾出一聲輕微的呼嚕。她猛地停住，羞惱地抬眼看他，像是在警告他不準聽見。",
     next: "evening_book",
   },
   evening_book: {
     speaker: "旁白",
-    text: "入夜前，塞德里克在书桌上摊开一本旧童话。那是王宫里少数没有被战争和政务染脏的东西，纸页边缘已经被翻得发软。",
+    text: "入夜前，塞德裡克在書桌上攤開一本舊童話。那是王宮裡少數沒有被戰爭和政務染髒的東西，紙頁邊緣已經被翻得發軟。",
     next: "cedric_reads_fable",
   },
   cedric_reads_fable: {
     cg: "eveningFable",
     cgMotion: "eveningFable",
-    speaker: "塞德里克",
-    text: "故事里说，月亮把迷路的猫藏进国王的袖子里。国王起初以为自己捡到宝物。",
+    speaker: "塞德裡克",
+    text: "故事裡說，月亮把迷路的貓藏進國王的袖子裡。國王起初以為自己撿到寶物。",
     next: "cedric_reads_fable_b",
   },
   cedric_reads_fable_b: {
-    speaker: "塞德里克",
-    text: "后来他才明白，那只猫每天夜里都在替他赶走噩梦。小孩子才信这种结尾。",
+    speaker: "塞德裡克",
+    text: "後來他才明白，那隻貓每天夜裡都在替他趕走噩夢。小孩子才信這種結尾。",
     next: "cedric_reads_fable_c",
   },
   cedric_reads_fable_c: {
-    speaker: "塞德里克",
-    text: "不过老书记官念的时候，我每次都装睡。",
+    speaker: "塞德裡克",
+    text: "不過老書記官念的時候，我每次都裝睡。",
     next: "cat_pretends_sleep",
   },
   cat_pretends_sleep: {
     speaker: "旁白",
-    text: "窗台上的猫闭着眼，尾巴却一下比一下慢地晃。她显然在听，又坚决不肯承认自己在听。",
+    text: "窗臺上的貓閉著眼，尾巴卻一下比一下慢地晃。她顯然在聽，又堅決不肯承認自己在聽。",
     next: "cedric_tutor_memory",
   },
   cedric_tutor_memory: {
-    speaker: "塞德里克",
-    text: "老书记官以前也给我念过这段。他说人会把害怕失去的东西叫作所有物，这样失去时就能假装只是财产损坏。",
+    speaker: "塞德裡克",
+    text: "老書記官以前也給我念過這段。他說人會把害怕失去的東西叫作所有物，這樣失去時就能假裝只是財產損壞。",
     next: "antalia_opens_eye",
   },
   antalia_opens_eye: {
     speaker: "旁白",
-    text: "安塔莉亚睁开一只眼。那一眼没有温柔，却有判断。她在判断这个国王说这些话，是诱饵，是忏悔，还是他自己也不懂的求救。",
+    text: "安塔莉亞睜開一隻眼。那一眼沒有溫柔，卻有判斷。她在判斷這個國王說這些話，是誘餌，是懺悔，還是他自己也不懂的求救。",
     next: "cedric_not_ready",
   },
   cedric_not_ready: {
-    speaker: "塞德里克",
-    text: "别这样看我。我还没高尚到能放你走。可我也没低劣到要靠一把锁证明你属于我。今晚先这样，半步也算进步。",
+    speaker: "塞德裡克",
+    text: "別這樣看我。我還沒高尚到能放你走。可我也沒低劣到要靠一把鎖證明你屬於我。今晚先這樣，半步也算進步。",
     next: "quiet_bond",
   },
   quiet_bond: {
     speaker: "旁白",
-    text: "她轻轻跳下窗台，绕开他的手，最后选在离书桌半步远的地毯上蜷下。原谅还没有来，今晚她暂时不走。",
+    text: "她輕輕跳下窗臺，繞開他的手，最後選在離書桌半步遠的地毯上蜷下。原諒還沒有來，今晚她暫時不走。",
     next: "moon",
   },
   moon: {
-    chapter: "月圆之夜",
+    chapter: "月圓之夜",
     bg: "entrance",
     sprite: null,
     speaker: "旁白",
-    text: "月圆之夜，猫窝里只剩一团被精心整理过的毯子。塞德里克放下酒杯，身形无声地没入走廊阴影。",
+    text: "月圓之夜，貓窩裡只剩一團被精心整理過的毯子。塞德裡克放下酒杯，身形無聲地沒入走廊陰影。",
     next: "debate_follow",
   },
   debate_follow: {
     cg: "moonCorridor",
     cgMotion: "moonCorridor",
-    speaker: "塞德里克",
-    text: "我本可以叫卫兵，封死密道，再让宫廷法师把每一块石砖刻上禁制。",
+    speaker: "塞德裡克",
+    text: "我本可以叫衛兵，封死密道，再讓宮廷法師把每一塊石磚刻上禁制。",
     next: "debate_follow_b",
   },
   debate_follow_b: {
-    speaker: "塞德里克",
-    text: "那样很省事，我也很擅长省事。可她若明天继续装睡，我大概会觉得自己赢得很难看。",
+    speaker: "塞德裡克",
+    text: "那樣很省事，我也很擅長省事。可她若明天繼續裝睡，我大概會覺得自己贏得很難看。",
     next: "arc_choice_private",
   },
   arc_choice_private: {
-    speaker: "塞德里克",
-    text: "我想起老书记官那句讨厌的话。锁能关门，关不住人愿不愿意回头。至少今晚，我想看看她究竟要去哪，也看看我有没有胆量不先伸手抓住她。",
+    speaker: "塞德裡克",
+    text: "我想起老書記官那句討厭的話。鎖能關門，關不住人願不願意回頭。至少今晚，我想看看她究竟要去哪，也看看我有沒有膽量不先伸手抓住她。",
     next: "magic_wall",
   },
   magic_wall: {
     speaker: "旁白",
-    text: "王宫深处的死胡同前，幽蓝色术式一条接一条熄灭。月光照在猫的身上，然后皮毛褪去，少女的身影缓缓成形。",
+    text: "王宮深處的死胡同前，幽藍色術式一條接一條熄滅。月光照在貓的身上，然後皮毛褪去，少女的身影緩緩成形。",
     next: "human_reveal_cg",
   },
   human_reveal_cg: {
     cg: "humanReveal",
     cgMotion: "humanReveal",
     speaker: "旁白",
-    text: "月光像银色王冠落在她发间。塞德里克终于看见安塔莉亚真正的样子，也看见她拼命藏住的孤独与骄傲。",
+    text: "月光像銀色王冠落在她發間。塞德裡克終於看見安塔莉亞真正的樣子，也看見她拼命藏住的孤獨與驕傲。",
     next: "human_reveal",
   },
   human_reveal: {
     sprite: "antalia",
     speaker: "旁白",
-    text: "金发如瀑，蓝眼如海。她头顶竖着浅杏色猫耳，腰间垂着蓬松长尾，赤足踩在冰凉石板上。",
+    text: "金髮如瀑，藍眼如海。她頭頂豎著淺杏色貓耳，腰間垂著蓬鬆長尾，赤足踩在冰涼石板上。",
     next: "antalia_first",
   },
   antalia_first: {
-    speaker: "安塔莉亚",
-    text: "破。别抖，别停，别回头。父王说过，王室血脉记得回家的路。哪怕那条路只剩一页被人藏起来的旧书。",
+    speaker: "安塔莉亞",
+    text: "破。別抖，別停，別回頭。父王說過，王室血脈記得回家的路。哪怕那條路只剩一頁被人藏起來的舊書。",
     next: "antalia_goal",
   },
   antalia_goal: {
     speaker: "旁白",
-    text: "那道咒没有指向王宫外墙。幽蓝色术式向内塌陷，禁书库的封印露出缝隙。一个急着逃走的人，不会先去偷一本七百年前的旧书。",
+    text: "那道咒沒有指向王宮外牆。幽藍色術式向內塌陷，禁書庫的封印露出縫隙。一個急著逃走的人，不會先去偷一本七百年前的舊書。",
     next: "follow_library",
   },
   follow_library: {
-    speaker: "塞德里克",
-    text: "玩够了。",
+    speaker: "塞德裡克",
+    text: "玩夠了。",
     next: "library_inside",
   },
   library_inside: {
-    chapter: "禁书库",
+    chapter: "禁書庫",
     bg: "library",
     sprite: "antalia",
     speaker: "旁白",
-    text: "禁书库内，黑色书架与苍白长明灯围住石台。安塔莉亚背对入口，俯身阅读摊开的羊皮纸。",
+    text: "禁書庫內，黑色書架與蒼白長明燈圍住石臺。安塔莉亞背對入口，俯身閱讀攤開的羊皮紙。",
     next: "library_page",
   },
   library_page: {
     speaker: "旁白",
-    text: "羊皮纸上画着一枚被剖开的月轮。旁边的古语被她用指尖一行行描过：灵魂可切，记忆可封，形体可伪。",
+    text: "羊皮紙上畫著一枚被剖開的月輪。旁邊的古語被她用指尖一行行描過：靈魂可切，記憶可封，形體可偽。",
     next: "antalia_private_goal",
   },
   antalia_private_goal: {
     cg: "librarySpellbook",
     cgMotion: "librarySpellbook",
-    speaker: "安塔莉亚",
-    text: "父王说过，王室血脉不会无故退化。我醒来时只剩猫的身体，记忆像被剪断的线。",
+    speaker: "安塔莉亞",
+    text: "父王說過，王室血脈不會無故退化。我醒來時只剩貓的身體，記憶像被剪斷的線。",
     next: "antalia_private_goal_b",
   },
   antalia_private_goal_b: {
-    speaker: "安塔莉亚",
-    text: "若我找不到术式源头，就只能听别人用笼子、项圈和食盆定义我是谁。",
+    speaker: "安塔莉亞",
+    text: "若我找不到術式源頭，就只能聽別人用籠子、項圈和食盆定義我是誰。",
     next: "cedric_hears_name",
   },
   cedric_hears_name: {
     speaker: "旁白",
-    text: "她说“父王”时，声音几乎碎在喉咙里。公主的骄傲撑着她站直，女儿的痛却从每个字缝里漏出来。",
+    text: "她說「父王」時，聲音幾乎碎在喉嚨裡。公主的驕傲撐著她站直，女兒的痛卻從每個字縫裡漏出來。",
     next: "cedric_memory_of_report",
   },
   cedric_memory_of_report: {
-    speaker: "塞德里克",
-    text: "战报里写的是猫族王族死于宫廷自焚。可自焚的宫殿不会把术式痕迹擦得那么干净。",
+    speaker: "塞德裡克",
+    text: "戰報裡寫的是貓族王族死於宮廷自焚。可自焚的宮殿不會把術式痕跡擦得那麼乾淨。",
     next: "cedric_can_use_her",
   },
   cedric_can_use_her: {
-    speaker: "塞德里克",
-    text: "如果她真能解开灵魂切割术，我就能拿到先王战争的证据，也能把朝堂上那些老狐狸从暗处逼出来。",
+    speaker: "塞德裡克",
+    text: "如果她真能解開靈魂切割術，我就能拿到先王戰爭的證據，也能把朝堂上那些老狐狸從暗處逼出來。",
     next: "cedric_catches_self",
   },
   cedric_catches_self: {
     speaker: "旁白",
-    text: "他本该只想到利用。可看见她赤足站在寒冷石地上，指节因为翻书太久而发白，他忽然觉得这念头有些刺耳。",
+    text: "他本該只想到利用。可看見她赤足站在寒冷石地上，指節因為翻書太久而發白，他忽然覺得這念頭有些刺耳。",
     next: "caught",
   },
   caught: {
     cg: "libraryConfrontation",
     cgMotion: "libraryConfrontation",
-    speaker: "塞德里克",
-    text: "三年来，你每天晚上从我的床上爬起来，变成人，光着脚走到这里。",
+    speaker: "塞德裡克",
+    text: "三年來，你每天晚上從我的床上爬起來，變成人，光著腳走到這裡。",
     next: "caught_b",
   },
   caught_b: {
-    speaker: "塞德里克",
-    text: "就为了偷看一本七百年前的旧书？路线倒是谨慎，偏偏忘了石地会留下水痕。",
+    speaker: "塞德裡克",
+    text: "就為了偷看一本七百年前的舊書？路線倒是謹慎，偏偏忘了石地會留下水痕。",
     next: "antalia_startled",
   },
   antalia_startled: {
     speaker: "旁白",
-    text: "安塔莉亚猛地回身。猫耳完全竖起，尾巴炸开，蓝眼睛缩成细线。她先扫过他的手，确认那里没有刀，再看向门。",
+    text: "安塔莉亞猛地回身。貓耳完全豎起，尾巴炸開，藍眼睛縮成細線。她先掃過他的手，確認那裡沒有刀，再看向門。",
     next: "cedric_no_guards",
   },
   cedric_no_guards: {
-    speaker: "塞德里克",
-    text: "别找了。没有卫兵，没有锁链，也没有魔法师。今晚这里只有我。你若要逃，门在我身后；你若要打，我也不会喊人。",
+    speaker: "塞德裡克",
+    text: "別找了。沒有衛兵，沒有鎖鏈，也沒有魔法師。今晚這裡只有我。你若要逃，門在我身後；你若要打，我也不會喊人。",
     next: "antalia_accuse",
   },
   antalia_accuse: {
-    speaker: "安塔莉亚",
-    text: "所以你跟了一路，只为了欣赏战利品会说话的样子？还是想确认我除了装猫、认路和翻旧书以外，还剩多少能被你放进账本里的价值？",
+    speaker: "安塔莉亞",
+    text: "所以你跟了一路，只為了欣賞戰利品會說話的樣子？還是想確認我除了裝貓、認路和翻舊書以外，還剩多少能被你放進帳本裡的價值？",
     next: "cedric_answer_badly",
   },
   cedric_answer_badly: {
-    speaker: "塞德里克",
-    text: "都有。我可以撒谎，说自己只是担心你踩伤脚，也可以说全是为了王国。可你已经听过太多漂亮话了，我不想再拿一张新网盖住旧网。",
+    speaker: "塞德裡克",
+    text: "都有。我可以撒謊，說自己只是擔心你踩傷腳，也可以說全是為了王國。可你已經聽過太多漂亮話了，我不想再拿一張新網蓋住舊網。",
     next: "truth_hurts",
   },
   truth_hurts: {
     speaker: "旁白",
-    text: "这句诚实比谎言更伤人。安塔莉亚抿紧嘴唇，刚刚在花园和议事厅里积攒起的一点点松动，又被迫缩回坚硬的壳里。",
+    text: "這句誠實比謊言更傷人。安塔莉亞抿緊嘴唇，剛剛在花園和議事廳裡積攢起的一點點鬆動，又被迫縮回堅硬的殼裡。",
     next: "cedric_learns",
   },
   cedric_learns: {
-    speaker: "塞德里克",
-    text: "话出口的一瞬间，我就知道自己错了。王习惯把真心藏进刀鞘里，说出口时总带着刃。",
+    speaker: "塞德裡克",
+    text: "話出口的一瞬間，我就知道自己錯了。王習慣把真心藏進刀鞘裡，說出口時總帶著刃。",
     next: "cedric_learns_b",
   },
   cedric_learns_b: {
-    speaker: "塞德里克",
-    text: "可她今晚没有站在朝堂上。她只是光着脚，抱着残页，还在找家的女孩。",
+    speaker: "塞德裡克",
+    text: "可她今晚沒有站在朝堂上。她只是光著腳，抱著殘頁，還在找家的女孩。",
     next: "teaser_reveal",
   },
   teaser_reveal: {
     speaker: "旁白",
-    text: "为了不让自己显得太认真，他从身后拿出那根逗猫棒。银铃在禁书库里响起，清脆得近乎残忍。",
+    text: "為了不讓自己顯得太認真，他從身後拿出那根逗貓棒。銀鈴在禁書庫裡響起，清脆得近乎殘忍。",
     next: "choice_library",
   },
   choice_library: {
@@ -727,14 +727,14 @@ const story = {
         next: "pressure",
       },
       {
-        label: "退开半步",
-        hint: "把选择还给她",
+        label: "退開半步",
+        hint: "把選擇還給她",
         effects: { vigilance: -2, closeness: 2 },
         next: "step_back",
       },
       {
-        label: "轻碰耳尖",
-        hint: "只有足够近才做得到",
+        label: "輕碰耳尖",
+        hint: "只有足夠近才做得到",
         requires: (stats) => stats.closeness >= 5 && stats.observation >= 1,
         effects: { closeness: 3, vigilance: 1 },
         next: "ear_touch",
@@ -743,42 +743,42 @@ const story = {
   },
   pressure: {
     speaker: "旁白",
-    text: "她的尾巴炸成一团，蓝眼睛里翻起尖锐的敌意。你得到了答案，也把门关得更紧了一些。",
+    text: "她的尾巴炸成一團，藍眼睛裡翻起尖銳的敵意。你得到了答案，也把門關得更緊了一些。",
     next: "truth_hint",
   },
   step_back: {
-    speaker: "塞德里克",
-    text: "行了，不逗你了。刚才那句话很难听，我知道。你可以继续讨厌我，但别因为我嘴硬，就把能救你的线索一起扔掉。",
+    speaker: "塞德裡克",
+    text: "行了，不逗你了。剛才那句話很難聽，我知道。你可以繼續討厭我，但別因為我嘴硬，就把能救你的線索一起扔掉。",
     next: "ask_discovered",
   },
   ear_touch: {
     speaker: "旁白",
-    text: "指尖触到猫耳的一瞬间，她整个人僵住。下一秒，她猛地按住你的手腕，却没有真的推开。",
+    text: "指尖觸到貓耳的一瞬間，她整個人僵住。下一秒，她猛地按住你的手腕，卻沒有真的推開。",
     next: "ask_discovered",
   },
   ask_discovered: {
-    speaker: "安塔莉亚",
-    text: "你什么时候发现的？别说从今晚开始。你看我的眼神早就不对，像猎人盯着陷阱，又像……算了，后半句当我没说。",
+    speaker: "安塔莉亞",
+    text: "你什麼時候發現的？別說從今晚開始。你看我的眼神早就不對，像獵人盯著陷阱，又像……算了，後半句當我沒說。",
     next: "first_day",
   },
   first_day: {
-    speaker: "塞德里克",
-    text: "第一天。普通猫被挠下巴会舒服得眯眼睛，你却先缩瞳孔，再放松。那是有意识地在控制自己的反应。",
+    speaker: "塞德裡克",
+    text: "第一天。普通貓被撓下巴會舒服得眯眼睛，你卻先縮瞳孔，再放鬆。那是有意識地在控制自己的反應。",
     next: "truth_hint",
   },
   truth_hint: {
-    speaker: "塞德里克",
-    text: "灵魂切割术。你查这个，是为了找猫族覆灭的真相？如果这东西也牵到我父王留下的旧案，我们就都没有退路了。",
+    speaker: "塞德裡克",
+    text: "靈魂切割術。你查這個，是為了找貓族覆滅的真相？如果這東西也牽到我父王留下的舊案，我們就都沒有退路了。",
     next: "same_goal",
   },
   same_goal: {
-    speaker: "塞德里克",
-    text: "你有没有想过，我留着你的命，也许不只出于占有欲。你要找夺走身体的人，我要找篡改战报的人。两条路撞在一起，总比各自撞墙强。",
+    speaker: "塞德裡克",
+    text: "你有沒有想過，我留著你的命，也許不只出於佔有欲。你要找奪走身體的人，我要找篡改戰報的人。兩條路撞在一起，總比各自撞牆強。",
     next: "chapter_end",
   },
   chapter_end: {
     speaker: "旁白",
-    text: "长明灯的火光跳了一下。羊皮纸右下角的小字一闪而过：施术者亦可自我切割。",
+    text: "長明燈的火光跳了一下。羊皮紙右下角的小字一閃而過：施術者亦可自我切割。",
     next: "ch2_dawn",
   },
   ch2_dawn: {
@@ -788,51 +788,51 @@ const story = {
     cg: "truceLibrary",
     cgMotion: "librarySpellbook",
     speaker: "旁白",
-    text: "天快亮时，两人还坐在禁书库里。桌上只有一页残卷，一盏冷灯，还有一场谁都不肯先服软的沉默。",
+    text: "天快亮時，兩人還坐在禁書庫裡。桌上只有一頁殘卷，一盞冷燈，還有一場誰都不肯先服軟的沉默。",
     next: "ch2_cedric_apology",
   },
   ch2_cedric_apology: {
-    speaker: "塞德里克",
-    text: "昨晚那句“都有”，我收回一半。利用是真的。担心也是真的。我说得太像审讯。",
+    speaker: "塞德裡克",
+    text: "昨晚那句「都有」，我收回一半。利用是真的。擔心也是真的。我說得太像審訊。",
     next: "ch2_antalia_boundary",
   },
   ch2_antalia_boundary: {
-    speaker: "安塔莉亚",
-    text: "我不需要你把话修得好听。你要用我，就明说。你要帮我，也别装成施舍。",
+    speaker: "安塔莉亞",
+    text: "我不需要你把話修得好聽。你要用我，就明說。你要幫我，也別裝成施捨。",
     next: "ch2_terms",
   },
   ch2_terms: {
-    speaker: "塞德里克",
-    text: "那就立约。你查灵魂切割术，我查战报。证据共享，行动同路。谁先藏刀，谁先退出。",
+    speaker: "塞德裡克",
+    text: "那就立約。你查靈魂切割術，我查戰報。證據共享，行動同路。誰先藏刀，誰先退出。",
     next: "ch2_antalia_terms",
   },
   ch2_antalia_terms: {
-    speaker: "安塔莉亚",
-    text: "再加一条。猫族俘虏归我查问。你的人不准逼供，不准拿他们当筹码。",
+    speaker: "安塔莉亞",
+    text: "再加一條。貓族俘虜歸我查問。你的人不準逼供，不準拿他們當籌碼。",
     next: "ch2_cedric_terms",
   },
   ch2_cedric_terms: {
-    speaker: "塞德里克",
-    text: "可以。你也答应我，今晚之后别再光脚踩石地。王室血脉冻病了，很难写进盟约。",
+    speaker: "塞德裡克",
+    text: "可以。你也答應我，今晚之後別再光腳踩石地。王室血脈凍病了，很難寫進盟約。",
     next: "ch2_first_smile",
   },
   ch2_first_smile: {
     speaker: "旁白",
-    text: "安塔莉亚盯了他一会儿。她没有笑，只是把尾巴从椅脚边收了回来。那已经很接近让步。",
+    text: "安塔莉亞盯了他一會兒。她沒有笑，只是把尾巴從椅腳邊收了回來。那已經很接近讓步。",
     next: "choice_truce",
   },
   choice_truce: {
     choices: [
       {
-        label: "写下契约",
-        hint: "把话写死",
+        label: "寫下契約",
+        hint: "把話寫死",
         effects: { vigilance: -1, observation: 1 },
         flags: { formalPact: true },
         next: "ch2_write_pact",
       },
       {
         label: "伸手言和",
-        hint: "先给温度",
+        hint: "先給溫度",
         effects: { closeness: 2 },
         flags: { warmPact: true },
         next: "ch2_handshake",
@@ -841,12 +841,12 @@ const story = {
   },
   ch2_write_pact: {
     speaker: "旁白",
-    text: "他们把盟约写在残卷背面。字迹并不漂亮，却每一条都清楚。安塔莉亚收下了那页纸。",
+    text: "他們把盟約寫在殘卷背面。字跡並不漂亮，卻每一條都清楚。安塔莉亞收下了那頁紙。",
     next: "ch2_morning_camp",
   },
   ch2_handshake: {
     speaker: "旁白",
-    text: "塞德里克伸出手。安塔莉亚迟疑片刻，指尖碰上去，又很快撤开。她的耳尖红得很明显。",
+    text: "塞德裡克伸出手。安塔莉亞遲疑片刻，指尖碰上去，又很快撤開。她的耳尖紅得很明顯。",
     next: "ch2_morning_camp",
   },
   ch2_morning_camp: {
@@ -854,87 +854,87 @@ const story = {
     cg: "refugeeCamp",
     cgMotion: "moonCorridor",
     speaker: "旁白",
-    text: "清晨，他们去了北门营地。雪水和药草味混在一起。猫族俘虏看见安塔莉亚，先跪下，再哭出声。",
+    text: "清晨，他們去了北門營地。雪水和藥草味混在一起。貓族俘虜看見安塔莉亞，先跪下，再哭出聲。",
     next: "ch2_child",
   },
   ch2_child: {
     speaker: "旁白",
-    text: "一个小女孩发着烧，怀里抱着昨夜那只灰白小猫。她看见王冠，下意识把面包藏进袖子。",
+    text: "一個小女孩發著燒，懷裡抱著昨夜那隻灰白小貓。她看見王冠，下意識把面包藏進袖子。",
     next: "ch2_antalia_kneel",
   },
   ch2_antalia_kneel: {
-    speaker: "安塔莉亚",
-    text: "别跪。活下来的人不欠我跪礼。把手伸出来，我看看你烧到哪里了。",
+    speaker: "安塔莉亞",
+    text: "別跪。活下來的人不欠我跪禮。把手伸出來，我看看你燒到哪裡了。",
     next: "ch2_cedric_glove",
   },
   ch2_cedric_glove: {
-    speaker: "塞德里克",
-    text: "药箱给她。还有，营门外的贵族车队拦住。今天谁都别来认领功劳。",
+    speaker: "塞德裡克",
+    text: "藥箱給她。還有，營門外的貴族車隊攔住。今天誰都別來認領功勞。",
     next: "ch2_servant_report",
   },
   ch2_servant_report: {
-    speaker: "侍从",
-    text: "陛下，南境贵族已经在门口等了半个时辰。他们说粮车迟到，要您给说法。",
+    speaker: "侍從",
+    text: "陛下，南境貴族已經在門口等了半個時辰。他們說糧車遲到，要您給說法。",
     next: "ch2_cedric_small_rule",
   },
   ch2_cedric_small_rule: {
-    speaker: "塞德里克",
-    text: "让他们等。这里的孩子先退烧。粮车的事，我亲自记账。",
+    speaker: "塞德裡克",
+    text: "讓他們等。這裡的孩子先退燒。糧車的事，我親自記帳。",
     next: "ch2_antalia_question",
   },
   ch2_antalia_question: {
-    speaker: "安塔莉亚",
-    text: "你总说记账。人命在你的账里排第几？",
+    speaker: "安塔莉亞",
+    text: "你總說記帳。人命在你的帳裡排第幾？",
     next: "ch2_cedric_answer",
   },
   ch2_cedric_answer: {
-    speaker: "塞德里克",
-    text: "排在最前。只是很多人喜欢把自己的名字写在前面，挡住后面的人命。",
+    speaker: "塞德裡克",
+    text: "排在最前。只是很多人喜歡把自己的名字寫在前面，擋住後面的人命。",
     next: "ch2_antalia_watch",
   },
   ch2_antalia_watch: {
     speaker: "旁白",
-    text: "安塔莉亚没有接话。她低头喂女孩喝药，尾巴却轻轻绕过小猫，替它挡住冷风。",
+    text: "安塔莉亞沒有接話。她低頭餵女孩喝藥，尾巴卻輕輕繞過小貓，替它擋住冷風。",
     next: "ch2_child_name",
   },
   ch2_child_name: {
-    speaker: "侍从",
-    text: "陛下，那孩子问灰猫能不能留下。营规里没有这一条。",
+    speaker: "侍從",
+    text: "陛下，那孩子問灰貓能不能留下。營規裡沒有這一條。",
     next: "ch2_antalia_rule",
   },
   ch2_antalia_rule: {
-    speaker: "安塔莉亚",
-    text: "那就添一条。营地里能活下来的小东西，都有名字。",
+    speaker: "安塔莉亞",
+    text: "那就添一條。營地裡能活下來的小東西，都有名字。",
     next: "ch2_cedric_watch_rule",
   },
   ch2_cedric_watch_rule: {
-    speaker: "塞德里克",
-    text: "你给我的律令写得倒快。",
+    speaker: "塞德裡克",
+    text: "你給我的律令寫得倒快。",
     next: "ch2_antalia_name_cat",
   },
   ch2_antalia_name_cat: {
-    speaker: "安塔莉亚",
-    text: "它叫面包。因为它为了半块面包差点被扔出去。",
+    speaker: "安塔莉亞",
+    text: "它叫麵包。因為它為了半塊麵包差點被扔出去。",
     next: "ch2_cedric_nearly_laugh",
   },
   ch2_cedric_nearly_laugh: {
     speaker: "旁白",
-    text: "塞德里克偏过脸，像是咳了一声。安塔莉亚看见了，却很宽容地放过他。",
+    text: "塞德裡克偏過臉，像是咳了一聲。安塔莉亞看見了，卻很寬容地放過他。",
     next: "ch2_future",
   },
   ch2_future: {
-    speaker: "塞德里克",
-    text: "若旧王都还能重建，你第一条律令也打算这么写？",
+    speaker: "塞德裡克",
+    text: "若舊王都還能重建，你第一條律令也打算這麼寫？",
     next: "ch2_antalia_future",
   },
   ch2_antalia_future: {
-    speaker: "安塔莉亚",
-    text: "第一条写：不准把活物关进漂亮笼子。第二条写：国王犯错也要道歉。",
+    speaker: "安塔莉亞",
+    text: "第一條寫：不準把活物關進漂亮籠子。第二條寫：國王犯錯也要道歉。",
     next: "ch2_cedric_future",
   },
   ch2_cedric_future: {
-    speaker: "塞德里克",
-    text: "第二条很危险。会让很多国王失业。",
+    speaker: "塞德裡克",
+    text: "第二條很危險。會讓很多國王失業。",
     next: "ch2_archive",
   },
   ch2_archive: {
@@ -942,45 +942,45 @@ const story = {
     cg: "archiveLedger",
     cgMotion: "librarySpellbook",
     speaker: "旁白",
-    text: "午后，老书记官带来一箱封存账册。灰尘落下时，塞德里克第一次看见先王的私印压在猫族粮单上。",
+    text: "午後，老書記官帶來一箱封存帳冊。灰塵落下時，塞德裡克第一次看見先王的私印壓在貓族糧單上。",
     next: "ch2_scribe_warning",
   },
   ch2_scribe_warning: {
-    speaker: "老书记官",
-    text: "陛下，这些账册我藏了七年。先王死前烧过一批，剩下的只够指向一个人。",
+    speaker: "老書記官",
+    text: "陛下，這些帳冊我藏了七年。先王死前燒過一批，剩下的只夠指向一個人。",
     next: "ch2_minister_name",
   },
   ch2_minister_name: {
-    speaker: "塞德里克",
-    text: "大臣。难怪他急着处决俘虏。活口越少，账越好改。",
+    speaker: "塞德裡克",
+    text: "大臣。難怪他急著處決俘虜。活口越少，帳越好改。",
     next: "ch2_antalia_memory",
   },
   ch2_antalia_memory: {
-    speaker: "安塔莉亚",
-    text: "我记得他的声音。王宫起火那晚，有人在父王门外说：钥匙已经换了。",
+    speaker: "安塔莉亞",
+    text: "我記得他的聲音。王宮起火那晚，有人在父王門外說：鑰匙已經換了。",
     next: "ch2_cedric_guilt",
   },
   ch2_cedric_guilt: {
-    speaker: "塞德里克",
-    text: "我攻城时只看见火。我以为自己来晚了。也许从一开始，就有人等我背这口锅。",
+    speaker: "塞德裡克",
+    text: "我攻城時只看見火。我以為自己來晚了。也許從一開始，就有人等我背這口鍋。",
     next: "ch2_scribe_push",
   },
   ch2_scribe_push: {
-    speaker: "老书记官",
-    text: "真相不怕晚，怕的是你们查到一半，又用王的骄傲把门关上。",
+    speaker: "老書記官",
+    text: "真相不怕晚，怕的是你們查到一半，又用王的驕傲把門關上。",
     next: "ch2_choice_archive",
   },
   ch2_choice_archive: {
     choices: [
       {
-        label: "先查账册",
-        hint: "先稳证据",
+        label: "先查帳冊",
+        hint: "先穩證據",
         effects: { observation: 2 },
         flags: { ledgerProof: true },
         next: "ch2_check_books",
       },
       {
-        label: "先问活口",
+        label: "先問活口",
         hint: "先追活口",
         effects: { vigilance: 1 },
         flags: { witnessProof: true },
@@ -990,149 +990,149 @@ const story = {
   },
   ch2_check_books: {
     speaker: "旁白",
-    text: "他们逐页核对粮印。每一笔都很小，连起来却像一条从猫族王宫拖回朝堂的血线。",
+    text: "他們逐頁核對糧印。每一筆都很小，連起來卻像一條從貓族王宮拖回朝堂的血線。",
     next: "ch2_depart",
   },
   ch2_question_camp: {
     speaker: "旁白",
-    text: "他们回到营地。老俘虏听见大臣的名字，手抖得连碗都拿不稳，却还是点了头。",
+    text: "他們回到營地。老俘虜聽見大臣的名字，手抖得連碗都拿不穩，卻還是點了頭。",
     next: "ch2_depart",
   },
   ch2_depart: {
     chapter: "第三章",
     bg: "entrance",
     speaker: "旁白",
-    text: "第三日，塞德里克带少数护卫出城。安塔莉亚披上灰斗篷，第一次以自己的脚走向故国。",
+    text: "第三日，塞德裡克帶少數護衛出城。安塔莉亞披上灰鬥篷，第一次以自己的腳走向故國。",
     next: "ch3_road",
   },
   ch3_road: {
-    speaker: "塞德里克",
-    text: "若你想现在回头，还来得及。旧王都不会因为你迟一天去，就少疼一点。",
+    speaker: "塞德裡克",
+    text: "若你想現在回頭，還來得及。舊王都不會因為你遲一天去，就少疼一點。",
     next: "ch3_antalia_reply",
   },
   ch3_antalia_reply: {
-    speaker: "安塔莉亚",
-    text: "我怕疼。可我更怕有一天，我只记得自己怕过。",
+    speaker: "安塔莉亞",
+    text: "我怕疼。可我更怕有一天，我只記得自己怕過。",
     next: "ch3_night_camp",
   },
   ch3_night_camp: {
     speaker: "旁白",
-    text: "夜里他们在废城外停下。风吹过断墙，篝火很小，小到照不亮任何人的表情。",
+    text: "夜裡他們在廢城外停下。風吹過斷牆，篝火很小，小到照不亮任何人的表情。",
     next: "ch3_cedric_father",
   },
   ch3_cedric_father: {
-    speaker: "塞德里克",
-    text: "我父王教我第一件事，是别在别人面前哭。他说眼泪会变成把柄。",
+    speaker: "塞德裡克",
+    text: "我父王教我第一件事，是別在別人面前哭。他說眼淚會變成把柄。",
     next: "ch3_antalia_father",
   },
   ch3_antalia_father: {
-    speaker: "安塔莉亚",
-    text: "我父王教我第一件事，是摔倒后先看自己痛不痛。痛就哭，哭完再站。",
+    speaker: "安塔莉亞",
+    text: "我父王教我第一件事，是摔倒後先看自己痛不痛。痛就哭，哭完再站。",
     next: "ch3_cedric_envy",
   },
   ch3_cedric_envy: {
-    speaker: "塞德里克",
-    text: "听起来很奢侈。",
+    speaker: "塞德裡克",
+    text: "聽起來很奢侈。",
     next: "ch3_antalia_reply_soft",
   },
   ch3_antalia_reply_soft: {
-    speaker: "安塔莉亚",
-    text: "明天到旧王都，我可能会哭。你可以转过身，也可以递手帕。",
+    speaker: "安塔莉亞",
+    text: "明天到舊王都，我可能會哭。你可以轉過身，也可以遞手帕。",
     next: "ch3_cedric_promise",
   },
   ch3_cedric_promise: {
-    speaker: "塞德里克",
-    text: "我带了两块。多的一块给面包擦爪子。",
+    speaker: "塞德裡克",
+    text: "我帶了兩塊。多的一塊給麵包擦爪子。",
     next: "ch3_ruins",
   },
   ch3_ruins: {
     cg: "oldCapitalRuins",
     cgMotion: "moonCorridor",
     speaker: "旁白",
-    text: "旧王都只剩半截月门。风穿过焦黑的廊柱，带起一串碎铃声。安塔莉亚在祭坛前停住。",
+    text: "舊王都只剩半截月門。風穿過焦黑的廊柱，帶起一串碎鈴聲。安塔莉亞在祭壇前停住。",
     next: "ch3_bell",
   },
   ch3_bell: {
     speaker: "旁白",
-    text: "她捡起一枚小小的银铃。铃舌已经断了，摇起来没有声音。她却像被那片安静刺中。",
+    text: "她撿起一枚小小的銀鈴。鈴舌已經斷了，搖起來沒有聲音。她卻像被那片安靜刺中。",
     next: "ch3_antalia_memory",
   },
   ch3_antalia_memory: {
-    speaker: "安塔莉亚",
-    text: "这是我弟弟的。他总把铃系在尾巴上，跑过走廊时吵得人头痛。",
+    speaker: "安塔莉亞",
+    text: "這是我弟弟的。他總把鈴系在尾巴上，跑過走廊時吵得人頭痛。",
     next: "ch3_cedric_space",
   },
   ch3_cedric_space: {
     speaker: "旁白",
-    text: "塞德里克停在三步之外。他没有安慰，也没有碰她。安塔莉亚终于允许自己哭了一会儿。",
+    text: "塞德裡克停在三步之外。他沒有安慰，也沒有碰她。安塔莉亞終於允許自己哭了一會兒。",
     next: "ch3_general_arrive",
   },
   ch3_general_arrive: {
-    speaker: "大将军",
-    text: "陛下，废墟东侧发现地下门。臣当年攻城时没有见过那条路。",
+    speaker: "大將軍",
+    text: "陛下，廢墟東側發現地下門。臣當年攻城時沒有見過那條路。",
     next: "ch3_antalia_anger",
   },
   ch3_antalia_anger: {
-    speaker: "安塔莉亚",
-    text: "你当然没有见过。那是王族逃生道。知道它的人，本该都在这里死了。",
+    speaker: "安塔莉亞",
+    text: "你當然沒有見過。那是王族逃生道。知道它的人，本該都在這裡死了。",
     next: "ch3_general_guilt",
   },
   ch3_general_guilt: {
-    speaker: "大将军",
-    text: "臣攻下城门时，内宫已经起火。若臣当日多追一步，也许还能救人。",
+    speaker: "大將軍",
+    text: "臣攻下城門時，內宮已經起火。若臣當日多追一步，也許還能救人。",
     next: "ch3_cedric_stop",
   },
   ch3_cedric_stop: {
-    speaker: "塞德里克",
-    text: "悔罪留到查完再说。她现在需要路，不需要第二个男人在废墟里谈自己有多痛。",
+    speaker: "塞德裡克",
+    text: "悔罪留到查完再說。她現在需要路，不需要第二個男人在廢墟裡談自己有多痛。",
     next: "ch3_antalia_look",
   },
   ch3_antalia_look: {
     speaker: "旁白",
-    text: "安塔莉亚抬头看了他一眼。这次她没有反驳。风把她的发尾吹到他披风上，又很快分开。",
+    text: "安塔莉亞抬頭看了他一眼。這次她沒有反駁。風把她的發尾吹到他披風上，又很快分開。",
     next: "ch3_altar",
   },
   ch3_altar: {
     cg: "altarMemory",
     cgMotion: "humanReveal",
     speaker: "旁白",
-    text: "地下祭坛亮起时，月石映出一段残影。先王倒在阵中，大臣的手按着王印，念完最后一句咒。",
+    text: "地下祭壇亮起時，月石映出一段殘影。先王倒在陣中，大臣的手按著王印，念完最後一句咒。",
     next: "ch3_memory_voice",
   },
   ch3_memory_voice: {
     speaker: "大臣",
-    text: "王族血脉可分，王国也可分。猫族的身，给新王做锁；猫族的魂，替旧王续命。",
+    text: "王族血脈可分，王國也可分。貓族的身，給新王做鎖；貓族的魂，替舊王續命。",
     next: "ch3_antalia_break",
   },
   ch3_antalia_break: {
-    speaker: "安塔莉亚",
-    text: "他把我变成猫，为了把我带到你身边。你一直在替他看守钥匙。",
+    speaker: "安塔莉亞",
+    text: "他把我變成貓，為了把我帶到你身邊。你一直在替他看守鑰匙。",
     next: "ch3_cedric_recoil",
   },
   ch3_cedric_recoil: {
-    speaker: "塞德里克",
-    text: "我戴了三年的王冠，原来只是他留给大臣的一把锁。",
+    speaker: "塞德裡克",
+    text: "我戴了三年的王冠，原來只是他留給大臣的一把鎖。",
     next: "ch3_choice_altar",
   },
   ch3_choice_altar: {
     choices: [
       {
         label: "追回火光",
-        hint: "立刻回宫",
+        hint: "立刻回宮",
         effects: { vigilance: 2 },
         flags: { urgentReturn: true },
         next: "ch3_return_now",
       },
       {
-        label: "护住她",
+        label: "護住她",
         hint: "先接住她",
         effects: { closeness: 2 },
         flags: { heldGrief: true },
         next: "ch3_hold_grief",
       },
       {
-        label: "问清铃声",
-        hint: "补上记忆",
+        label: "問清鈴聲",
+        hint: "補上記憶",
         effects: { observation: 2 },
         next: "ch3_ask_bell",
       },
@@ -1140,141 +1140,141 @@ const story = {
   },
   ch3_return_now: {
     speaker: "旁白",
-    text: "塞德里克立刻下令回宫。安塔莉亚握紧断铃，跟上他时脚步很稳，眼睛却红着。",
+    text: "塞德裡克立刻下令回宮。安塔莉亞握緊斷鈴，跟上他時腳步很穩，眼睛卻紅著。",
     next: "ch3_return",
   },
   ch3_hold_grief: {
     speaker: "旁白",
-    text: "他把披风披到她肩上。安塔莉亚抓住披风边缘，像抓住最后一块还没有烧尽的布。",
+    text: "他把披風披到她肩上。安塔莉亞抓住披風邊緣，像抓住最後一塊還沒有燒盡的布。",
     next: "ch3_return",
   },
   ch3_ask_bell: {
-    speaker: "塞德里克",
-    text: "铃声断了，不代表没人听见。你弟弟叫什么？",
+    speaker: "塞德裡克",
+    text: "鈴聲斷了，不代表沒人聽見。你弟弟叫什麼？",
     next: "ch3_name",
   },
   ch3_name: {
-    speaker: "安塔莉亚",
-    text: "莱恩。他总说自己长大后要当最吵的国王。",
+    speaker: "安塔莉亞",
+    text: "萊恩。他總說自己長大後要當最吵的國王。",
     next: "ch3_return",
   },
   ch3_return: {
     chapter: "第四章",
     bg: "throne",
     speaker: "旁白",
-    text: "他们赶回王宫时，钟声已经乱了。大臣站在王座前，手里拿着本该封在禁库里的旧王印。",
+    text: "他們趕回王宮時，鐘聲已經亂了。大臣站在王座前，手裡拿著本該封在禁庫裡的舊王印。",
     next: "ch4_coup_cg",
   },
   ch4_coup_cg: {
     cg: "palaceCoup",
     cgMotion: "humanReveal",
     speaker: "旁白",
-    text: "蓝色锁链从地砖里升起。朝臣们跪倒一片，没人敢看王座，也没人敢看那个被锁链护住的大臣。",
+    text: "藍色鎖鏈從地磚裡升起。朝臣們跪倒一片，沒人敢看王座，也沒人敢看那個被鎖鏈護住的大臣。",
     next: "ch4_minister_claim",
   },
   ch4_minister_claim: {
     speaker: "大臣",
-    text: "陛下，您被兽族妖女蛊惑。臣请出先王遗印，暂代国政，保王室清明。",
+    text: "陛下，您被獸族妖女蠱惑。臣請出先王遺印，暫代國政，保王室清明。",
     next: "ch4_cedric_laugh",
   },
   ch4_cedric_laugh: {
-    speaker: "塞德里克",
-    text: "你说保王室时，手别抖。那枚印只认血，不认你这种偷印的人。",
+    speaker: "塞德裡克",
+    text: "你說保王室時，手別抖。那枚印只認血，不認你這種偷印的人。",
     next: "ch4_antalia_public",
   },
   ch4_antalia_public: {
-    speaker: "安塔莉亚",
-    text: "他认得我。你把我变成猫，把我送到王座边。现在钥匙自己走回来了。",
+    speaker: "安塔莉亞",
+    text: "他認得我。你把我變成貓，把我送到王座邊。現在鑰匙自己走回來了。",
     next: "ch4_minister_cut",
   },
   ch4_minister_cut: {
     speaker: "大臣",
-    text: "钥匙就该插在锁里。公主殿下，你的魂本来就不完整。",
+    text: "鑰匙就該插在鎖裡。公主殿下，你的魂本來就不完整。",
     next: "ch4_chain",
   },
   ch4_chain: {
     speaker: "旁白",
-    text: "锁链穿过月光，直扑安塔莉亚。塞德里克一步挡在她身前，手背被蓝火划开。",
+    text: "鎖鏈穿過月光，直撲安塔莉亞。塞德裡克一步擋在她身前，手背被藍火劃開。",
     next: "ch4_cedric_wound",
   },
   ch4_cedric_wound: {
-    speaker: "塞德里克",
-    text: "我说过，谁先藏刀，谁先退出。你连上桌的资格都没了。",
+    speaker: "塞德裡克",
+    text: "我說過，誰先藏刀，誰先退出。你連上桌的資格都沒了。",
     next: "ch4_antalia_rune",
   },
   ch4_antalia_rune: {
     speaker: "旁白",
-    text: "安塔莉亚抓住锁链上的符文。她的猫耳被魔力压得发颤，却硬生生撕下一片蓝光。",
+    text: "安塔莉亞抓住鎖鏈上的符文。她的貓耳被魔力壓得發顫，卻硬生生撕下一片藍光。",
     next: "ch4_false_loss",
   },
   ch4_false_loss: {
     speaker: "旁白",
-    text: "王印突然亮起。塞德里克膝盖一软，眼神空了一瞬。大臣终于露出笑意。",
+    text: "王印突然亮起。塞德裡克膝蓋一軟，眼神空了一瞬。大臣終於露出笑意。",
     next: "ch4_minister_win",
   },
   ch4_minister_win: {
     speaker: "大臣",
-    text: "先王留下的不只一把锁。陛下，您身体里的那一半魂，也该物归原主。",
+    text: "先王留下的不只一把鎖。陛下，您身體裡的那一半魂，也該物歸原主。",
     next: "ch4_antalia_choice",
   },
   ch4_antalia_choice: {
-    speaker: "安塔莉亚",
-    text: "塞德里克，看着我。你属于你自己。你是那个把笼门打开的人。",
+    speaker: "安塔莉亞",
+    text: "塞德裡克，看著我。你屬於你自己。你是那個把籠門打開的人。",
     next: "ch4_cedric_return",
   },
   ch4_cedric_return: {
-    speaker: "塞德里克",
-    text: "我听见了。别喊那么大声，我还没死。",
+    speaker: "塞德裡克",
+    text: "我聽見了。別喊那麼大聲，我還沒死。",
     next: "ch4_retreat",
   },
   ch4_retreat: {
     speaker: "旁白",
-    text: "大将军率兵撞开侧门。老书记官把账册举过头顶。朝臣的沉默裂出第一道缝。",
+    text: "大將軍率兵撞開側門。老書記官把帳冊舉過頭頂。朝臣的沉默裂出第一道縫。",
     next: "ch4_after",
   },
   ch4_after: {
     cg: "infirmaryAftermath",
     cgMotion: "moonCorridor",
     speaker: "旁白",
-    text: "深夜，雨落在旧礼拜堂的彩窗上。塞德里克坐在长椅边，手上缠着安塔莉亚打的结。",
+    text: "深夜，雨落在舊禮拜堂的彩窗上。塞德裡克坐在長椅邊，手上纏著安塔莉亞打的結。",
     next: "ch4_bandage",
   },
   ch4_bandage: {
-    speaker: "安塔莉亚",
-    text: "你刚才差点站不起来。",
+    speaker: "安塔莉亞",
+    text: "你剛才差點站不起來。",
     next: "ch4_cedric_joke",
   },
   ch4_cedric_joke: {
-    speaker: "塞德里克",
-    text: "差点而已。王的膝盖很贵，不能随便送给叛臣看。",
+    speaker: "塞德裡克",
+    text: "差點而已。王的膝蓋很貴，不能隨便送給叛臣看。",
     next: "ch4_antalia_angry_soft",
   },
   ch4_antalia_angry_soft: {
-    speaker: "安塔莉亚",
-    text: "别开玩笑。我叫你的时候，你真的不在了。",
+    speaker: "安塔莉亞",
+    text: "別開玩笑。我叫你的時候，你真的不在了。",
     next: "ch4_cedric_soft",
   },
   ch4_cedric_soft: {
-    speaker: "塞德里克",
-    text: "我回来了。因为你叫的是我的名字。",
+    speaker: "塞德裡克",
+    text: "我回來了。因為你叫的是我的名字。",
     next: "ch4_near_confession",
   },
   ch4_near_confession: {
     speaker: "旁白",
-    text: "安塔莉亚低头系紧绷带。她的手指很稳，耳尖却比烛火还红。",
+    text: "安塔莉亞低頭繫緊繃帶。她的手指很穩，耳尖卻比燭火還紅。",
     next: "ch4_choice_after",
   },
   ch4_choice_after: {
     choices: [
       {
         label: "坐近一些",
-        hint: "别退",
+        hint: "別退",
         effects: { closeness: 2 },
         next: "ch4_closer",
       },
       {
         label: "留下守夜",
-        hint: "先稳住",
+        hint: "先穩住",
         effects: { vigilance: -1, observation: 1 },
         next: "ch4_watch",
       },
@@ -1282,44 +1282,44 @@ const story = {
   },
   ch4_closer: {
     speaker: "旁白",
-    text: "他没有再说话，只把受伤的手放到她能碰到的位置。安塔莉亚没有躲。",
+    text: "他沒有再說話，只把受傷的手放到她能碰到的位置。安塔莉亞沒有躲。",
     next: "ch5_plan",
   },
   ch4_watch: {
     speaker: "旁白",
-    text: "他们隔着一盏烛火坐到天亮。谁都没睡，谁也没把沉默当成逃避。",
+    text: "他們隔著一盞燭火坐到天亮。誰都沒睡，誰也沒把沉默當成逃避。",
     next: "ch5_plan",
   },
   ch5_plan: {
-    chapter: "终章",
+    chapter: "終章",
     bg: "library",
     speaker: "旁白",
-    text: "最后的术式藏在王座下。要破它，必须让两份被切开的魂同时承认自己的名字。",
+    text: "最後的術式藏在王座下。要破它，必須讓兩份被切開的魂同時承認自己的名字。",
     next: "ch5_scribe_key",
   },
   ch5_scribe_key: {
-    speaker: "老书记官",
-    text: "先王把恐惧切给儿子，把罪证切给猫族。你们若互相怀疑，术式就会合上。",
+    speaker: "老書記官",
+    text: "先王把恐懼切給兒子，把罪證切給貓族。你們若互相懷疑，術式就會合上。",
     next: "ch5_antalia_fear",
   },
   ch5_antalia_fear: {
-    speaker: "安塔莉亚",
-    text: "如果我失败，会变回猫吗？",
+    speaker: "安塔莉亞",
+    text: "如果我失敗，會變回貓嗎？",
     next: "ch5_cedric_answer",
   },
   ch5_cedric_answer: {
-    speaker: "塞德里克",
-    text: "你变成什么都行。别把自己交给他就行。",
+    speaker: "塞德裡克",
+    text: "你變成什麼都行。別把自己交給他就行。",
     next: "ch5_antalia_smile",
   },
   ch5_antalia_smile: {
-    speaker: "安塔莉亚",
-    text: "这句话听起来很难听。",
+    speaker: "安塔莉亞",
+    text: "這句話聽起來很難聽。",
     next: "ch5_cedric_smile",
   },
   ch5_cedric_smile: {
-    speaker: "塞德里克",
-    text: "我知道。可你听懂了。",
+    speaker: "塞德裡克",
+    text: "我知道。可你聽懂了。",
     next: "ch5_final_cg",
   },
   ch5_final_cg: {
@@ -1327,49 +1327,49 @@ const story = {
     cg: "finalRitual",
     cgMotion: "humanReveal",
     speaker: "旁白",
-    text: "月升到王座正上方时，断开的王印在两人掌心合拢。银蓝色光芒照亮整座大厅。",
+    text: "月升到王座正上方時，斷開的王印在兩人掌心合攏。銀藍色光芒照亮整座大廳。",
     next: "ch5_minister_last",
   },
   ch5_minister_last: {
     speaker: "大臣",
-    text: "你们以为信任能改写术式？王国从来靠恐惧活着。",
+    text: "你們以為信任能改寫術式？王國從來靠恐懼活著。",
     next: "ch5_cedric_last",
   },
   ch5_cedric_last: {
-    speaker: "塞德里克",
-    text: "恐惧只能让人跪下。站起来的人，你管不住。",
+    speaker: "塞德裡克",
+    text: "恐懼只能讓人跪下。站起來的人，你管不住。",
     next: "ch5_antalia_last",
   },
   ch5_antalia_last: {
-    speaker: "安塔莉亚",
-    text: "我的名字是安塔莉亚。钥匙、战利品、宠物，这些名字都滚开。",
+    speaker: "安塔莉亞",
+    text: "我的名字是安塔莉亞。鑰匙、戰利品、寵物，這些名字都滾開。",
     next: "ch5_break_spell",
   },
   ch5_break_spell: {
     speaker: "旁白",
-    text: "锁链一寸寸碎开。王印里的旧魂发出尖啸，又被晨光吞没。大臣手中的印章裂成粉末。",
+    text: "鎖鏈一寸寸碎開。王印裡的舊魂發出尖嘯，又被晨光吞沒。大臣手中的印章裂成粉末。",
     next: "ch5_public_truth",
   },
   ch5_public_truth: {
     speaker: "旁白",
-    text: "账册、残卷和俘虏证词摆上朝堂。旧案终于有了名字。死者仍然沉默，活人开始作证。",
+    text: "帳冊、殘卷和俘虜證詞擺上朝堂。舊案終於有了名字。死者仍然沉默，活人開始作證。",
     next: "ch5_public_choice",
   },
   ch5_public_choice: {
     speaker: "旁白",
-    text: "有人要求立刻处死大臣。有人害怕牵出更多旧贵族。大厅里第一次吵得像真正的朝堂。",
+    text: "有人要求立刻處死大臣。有人害怕牽出更多舊貴族。大廳裡第一次吵得像真正的朝堂。",
     next: "choice_trial",
   },
   choice_trial: {
     choices: [
       {
-        label: "公开证词",
-        hint: "让众人听见",
+        label: "公開證詞",
+        hint: "讓眾人聽見",
         effects: { observation: 1 },
         next: "ch5_open_trial",
       },
       {
-        label: "护住证人",
+        label: "護住證人",
         hint: "保住活口",
         effects: { vigilance: -1 },
         next: "ch5_guard_witness",
@@ -1377,73 +1377,73 @@ const story = {
     ],
   },
   ch5_open_trial: {
-    speaker: "塞德里克",
-    text: "公开审。每一份证词都念出来。王冠怕丢脸，百姓就只能丢命。",
+    speaker: "塞德裡克",
+    text: "公開審。每一份證詞都念出來。王冠怕丟臉，百姓就只能丟命。",
     next: "ch5_antalia_public_grief",
   },
   ch5_guard_witness: {
-    speaker: "安塔莉亚",
-    text: "先护住证人。死得太快的罪人，只会把真相一起带走。",
+    speaker: "安塔莉亞",
+    text: "先護住證人。死得太快的罪人，只會把真相一起帶走。",
     next: "ch5_antalia_public_grief",
   },
   ch5_antalia_public_grief: {
     speaker: "旁白",
-    text: "猫族俘虏站上台阶时，安塔莉亚没有替他们说话。她只是站在那里，让他们自己说。",
+    text: "貓族俘虜站上臺階時，安塔莉亞沒有替他們說話。她只是站在那裡，讓他們自己說。",
     next: "ch5_cedric_public_grief",
   },
   ch5_cedric_public_grief: {
     speaker: "旁白",
-    text: "塞德里克也没有替父王辩解。他听完每一个名字，把手放在王冠上，又慢慢放下。",
+    text: "塞德裡克也沒有替父王辯解。他聽完每一個名字，把手放在王冠上，又慢慢放下。",
     next: "ch5_minister_end",
   },
   ch5_minister_end: {
     speaker: "大臣",
-    text: "陛下，臣只是替王国做了必要的事。",
+    text: "陛下，臣只是替王國做了必要的事。",
     next: "ch5_sentence",
   },
   ch5_sentence: {
-    speaker: "塞德里克",
-    text: "王国不需要你替它杀人。押下去，公开审判。让每个失去家的人都能听见判词。",
+    speaker: "塞德裡克",
+    text: "王國不需要你替它殺人。押下去，公開審判。讓每個失去家的人都能聽見判詞。",
     next: "ch5_after_trial",
   },
   ch5_after_trial: {
     speaker: "旁白",
-    text: "秋天来时，北门营地拆了围栏。旧王都的月门被扶正，第一批猫族孩子回去种下白花。",
+    text: "秋天來時，北門營地拆了圍欄。舊王都的月門被扶正，第一批貓族孩子回去種下白花。",
     next: "ch5_garden_cg",
   },
   ch5_garden_cg: {
     cg: "sunriseEnding",
     cgMotion: "softOrder",
     speaker: "旁白",
-    text: "新修好的花园里，喷泉再次流动。那只灰白小猫跳上石沿，骄傲得像刚巡视完自己的王国。",
+    text: "新修好的花園裡，噴泉再次流動。那隻灰白小貓跳上石沿，驕傲得像剛巡視完自己的王國。",
     next: "ch5_no_crown",
   },
   ch5_no_crown: {
-    speaker: "安塔莉亚",
-    text: "你今天没戴王冠。",
+    speaker: "安塔莉亞",
+    text: "你今天沒戴王冠。",
     next: "ch5_cedric_end",
   },
   ch5_cedric_end: {
-    speaker: "塞德里克",
-    text: "太重。偶尔也该让脖子休息。再说，有人看见王冠就想咬。",
+    speaker: "塞德裡克",
+    text: "太重。偶爾也該讓脖子休息。再說，有人看見王冠就想咬。",
     next: "ch5_antalia_end",
   },
   ch5_antalia_end: {
-    speaker: "安塔莉亚",
-    text: "我现在可以用人的牙咬。",
+    speaker: "安塔莉亞",
+    text: "我現在可以用人的牙咬。",
     next: "ch5_choice_end",
   },
   ch5_choice_end: {
     choices: [
       {
-        label: "牵住她手",
+        label: "牽住她手",
         hint: "留在此刻",
         effects: { closeness: 1 },
         next: "ch5_hold_hand",
       },
       {
-        label: "并肩出城",
-        hint: "走向城门",
+        label: "並肩出城",
+        hint: "走向城門",
         effects: { observation: 1 },
         next: "ch5_side_by_side",
       },
@@ -1451,127 +1451,127 @@ const story = {
   },
   ch5_hold_hand: {
     speaker: "旁白",
-    text: "塞德里克伸出手。这一次，安塔莉亚没有碰一下就逃。她握住他，掌心温热。",
+    text: "塞德裡克伸出手。這一次，安塔莉亞沒有碰一下就逃。她握住他，掌心溫熱。",
     next: "final_words",
   },
   ch5_side_by_side: {
     speaker: "旁白",
-    text: "他们并肩走向城门。阳光落在两道影子上，中间没有笼子，也没有锁链。",
+    text: "他們並肩走向城門。陽光落在兩道影子上，中間沒有籠子，也沒有鎖鏈。",
     next: "final_words",
   },
   final_words: {
-    speaker: "塞德里克",
-    text: "安塔莉亚，留下来由你。离开也由你。你自己选。",
+    speaker: "塞德裡克",
+    text: "安塔莉亞，留下來由你。離開也由你。你自己選。",
     next: "final_answer",
   },
   final_answer: {
-    speaker: "安塔莉亚",
-    text: "那我今天留下。明天也许出去看看。后天回来吵你。",
+    speaker: "安塔莉亞",
+    text: "那我今天留下。明天也許出去看看。後天回來吵你。",
     next: "final_soft",
   },
   final_soft: {
-    speaker: "塞德里克",
-    text: "听起来很麻烦。",
+    speaker: "塞德裡克",
+    text: "聽起來很麻煩。",
     next: "final_smile",
   },
   final_smile: {
-    speaker: "安塔莉亚",
-    text: "你最讨厌无意义的损耗吧？我很有用。",
+    speaker: "安塔莉亞",
+    text: "你最討厭無意義的損耗吧？我很有用。",
     next: "final_close",
   },
   final_close: {
     speaker: "旁白",
-    text: "塞德里克笑了。那笑意卸下王座的重量，像一个终于学会开门的人，在日光里松了一口气。",
+    text: "塞德裡克笑了。那笑意卸下王座的重量，像一個終於學會開門的人，在日光裡鬆了一口氣。",
     next: "result",
   },
   result: {
     choices: [
       {
-        label: "走向尾声",
-        hint: "看结局",
+        label: "走向尾聲",
+        hint: "看結局",
         next: "ending",
       },
     ],
   },
   ending: {
-    chapter: "大结局",
+    chapter: "大結局",
     bg: "throne",
     sprite: "antalia",
-    speaker: "系统",
-    text: "大结局达成：软爪之约。笼门打开后，留下和离开都成了自由。",
+    speaker: "系統",
+    text: "大結局達成：軟爪之約。籠門打開後，留下和離開都成了自由。",
     next: null,
   },
 };
 
 const storySections = {
-  "序章：献礼与开笼": ["throneGift", "catIntro", "softOrder", "openCage"],
-  "第一章：早膳、救猫与议事厅": ["morningBreakfast", "saveCat", "councilSignal", "eveningFable"],
-  "月圆夜：真身、禁书与对峙": ["moonCorridor", "humanReveal", "librarySpellbook", "libraryConfrontation"],
-  "第二章：临时同盟与营地": ["truceLibrary", "refugeeCamp", "archiveLedger"],
-  "第三章：旧王都与真相": ["oldCapitalRuins", "altarMemory", "palaceCoup"],
-  "终章：政变、破咒与自由": ["infirmaryAftermath", "finalRitual", "sunriseEnding"],
+  "序章：獻禮與開籠": ["throneGift", "catIntro", "softOrder", "openCage"],
+  "第一章：早膳、救貓與議事廳": ["morningBreakfast", "saveCat", "councilSignal", "eveningFable"],
+  "月圓夜：真身、禁書與對峙": ["moonCorridor", "humanReveal", "librarySpellbook", "libraryConfrontation"],
+  "第二章：臨時同盟與營地": ["truceLibrary", "refugeeCamp", "archiveLedger"],
+  "第三章：舊王都與真相": ["oldCapitalRuins", "altarMemory", "palaceCoup"],
+  "終章：政變、破咒與自由": ["infirmaryAftermath", "finalRitual", "sunriseEnding"],
 };
 
 const branchMap = [
   {
     id: "choice_throne",
     chapter: "序章",
-    title: "献礼后的第一眼",
-    prompt: "塞德里克要维持王的冷面，还是承认自己看见了笼中猫的异常。",
+    title: "獻禮後的第一眼",
+    prompt: "塞德裡克要維持王的冷麵，還是承認自己看見了籠中貓的異常。",
   },
   {
     id: "choice_morning",
     chapter: "第一章",
-    title: "早膳试探",
-    prompt: "他可以靠近、维持体面，或故意逗她露出真实反应。",
+    title: "早膳試探",
+    prompt: "他可以靠近、維持體面，或故意逗她露出真實反應。",
   },
   {
     id: "choice_library",
-    chapter: "月圆夜",
-    title: "禁书库对峙",
-    prompt: "真相近在眼前，他选择施压、退让，还是用亲近打破僵局。",
+    chapter: "月圓夜",
+    title: "禁書庫對峙",
+    prompt: "真相近在眼前，他選擇施壓、退讓，還是用親近打破僵局。",
   },
   {
     id: "choice_truce",
     chapter: "第二章",
-    title: "临时同盟",
-    prompt: "这份同盟可以写成契约，也可以先从伸手开始。",
+    title: "臨時同盟",
+    prompt: "這份同盟可以寫成契約，也可以先從伸手開始。",
   },
   {
     id: "ch2_choice_archive",
     chapter: "第二章",
-    title: "追查旧账",
-    prompt: "线索分成两端：死账册里的证据，和活人口中的证词。",
+    title: "追查舊帳",
+    prompt: "線索分成兩端：死帳冊裡的證據，和活人口中的證詞。",
   },
   {
     id: "ch3_choice_altar",
     chapter: "第三章",
-    title: "旧王都祭坛",
-    prompt: "记忆正在崩落，塞德里克必须决定先追线索，还是先接住她。",
+    title: "舊王都祭壇",
+    prompt: "記憶正在崩落，塞德裡克必須決定先追線索，還是先接住她。",
   },
   {
     id: "ch4_choice_after",
-    chapter: "终章前夜",
-    title: "伤后守候",
-    prompt: "政变之后，亲近和克制都可能是照顾。",
+    chapter: "終章前夜",
+    title: "傷後守候",
+    prompt: "政變之後，親近和克制都可能是照顧。",
   },
   {
     id: "choice_trial",
-    chapter: "终章",
-    title: "公开审判",
-    prompt: "王座要选择把真相交给众人，还是先保住能说话的人。",
+    chapter: "終章",
+    title: "公開審判",
+    prompt: "王座要選擇把真相交給眾人，還是先保住能說話的人。",
   },
   {
     id: "ch5_choice_end",
-    chapter: "大结局",
-    title: "城门前",
-    prompt: "笼门已经打开，他最后要牵住此刻，或与她并肩走向城外。",
+    chapter: "大結局",
+    title: "城門前",
+    prompt: "籠門已經打開，他最後要牽住此刻，或與她並肩走向城外。",
   },
   {
     id: "result",
-    chapter: "大结局",
-    title: "尾声",
-    prompt: "进入结局确认。",
+    chapter: "大結局",
+    title: "尾聲",
+    prompt: "進入結局確認。",
   },
 ];
 
@@ -1621,24 +1621,24 @@ const musicMoods = {
 };
 
 const speakerActors = {
-  塞德里克: "cedric",
-  安塔莉亚: "antalia",
-  大将军: "general",
+  塞德裡克: "cedric",
+  安塔莉亞: "antalia",
+  大將軍: "general",
   大臣: "minister",
-  老书记官: "scribe",
+  老書記官: "scribe",
   侍女: "maid",
-  侍从: "servant",
+  侍從: "servant",
 };
 
 const actorNames = {
-  cedric: "塞德里克",
-  antalia: "安塔莉亚",
-  cat: "安塔莉亚",
-  general: "大将军",
+  cedric: "塞德裡克",
+  antalia: "安塔莉亞",
+  cat: "安塔莉亞",
+  general: "大將軍",
   minister: "大臣",
-  scribe: "老书记官",
+  scribe: "老書記官",
   maid: "侍女",
-  servant: "侍从",
+  servant: "侍從",
 };
 
 const defaultExpressions = {
@@ -1855,39 +1855,39 @@ function expressionFor(actor, node) {
   if (node.expression?.[actor]) return node.expression[actor];
   const text = node.text ?? "";
   if (actor === "cedric") {
-    if (/陛下|朕|别|没有|错|处理|战报|所以/.test(text)) return "stern";
-    if (/晚安|故事|十五岁|行了|同一样东西/.test(text)) return "soft";
+    if (/陛下|朕|別|沒有|錯|處理|戰報|所以/.test(text)) return "stern";
+    if (/晚安|故事|十五歲|行了|同一樣東西/.test(text)) return "soft";
   }
   if (actor === "antalia") {
-    if (/价值|战利品|破|父王|什么时候/.test(text)) return "angry";
-    if (/孤独|骄傲|真正/.test(text)) return "guarded";
+    if (/價值|戰利品|破|父王|什麼時候/.test(text)) return "angry";
+    if (/孤獨|驕傲|真正/.test(text)) return "guarded";
   }
   if (actor === "cat") {
-    if (/愤怒|警告|炸|戒备|敌人/.test(text)) return "angry";
-    if (/尾巴|默许|呼噜|暂时不走/.test(text)) return "soft";
+    if (/憤怒|警告|炸|戒備|敵人/.test(text)) return "angry";
+    if (/尾巴|默許|呼嚕|暫時不走/.test(text)) return "soft";
   }
   if (actor === "minister") {
-    if (/失体统|怎能当真|告急|造反/.test(text)) return "offended";
+    if (/失體統|怎能當真|告急|造反/.test(text)) return "offended";
     if (/官印/.test(text)) return "nervous";
   }
-  if (actor === "general") return /废墟|寻得/.test(text) ? "proud" : "stern";
-  if (actor === "scribe") return /锁|留下/.test(text) ? "warning" : "gentle";
-  if (actor === "maid") return /不适|吩咐/.test(text) ? "concerned" : "polite";
-  if (actor === "servant") return /处理掉/.test(text) ? "ashamed" : "neutral";
+  if (actor === "general") return /廢墟|尋得/.test(text) ? "proud" : "stern";
+  if (actor === "scribe") return /鎖|留下/.test(text) ? "warning" : "gentle";
+  if (actor === "maid") return /不適|吩咐/.test(text) ? "concerned" : "polite";
+  if (actor === "servant") return /處理掉/.test(text) ? "ashamed" : "neutral";
   return defaultExpressions[actor] ?? "neutral";
 }
 
 function castForNode(node) {
   if (node.cast) return node.cast.slice();
   if (node.cg && !speakerActor(node)) return [];
-  if (node.speaker === "系统" || node.choices) return [];
+  if (node.speaker === "系統" || node.choices) return [];
   const bg = Object.hasOwn(node, "bg") ? node.bg : state.currentBg;
   let cast = (sceneCasts[bg] ?? []).slice();
   if (node.sprite === "antalia" || node.cg === "humanReveal" || state.currentSprite === "antalia") {
     cast = cast.map((actor) => (actor === "cat" ? "antalia" : actor));
   }
   if (node.speaker === "侍女") cast = ["cedric", "cat", "maid"];
-  if (node.speaker === "侍从") cast = ["cedric", "cat", "servant"];
+  if (node.speaker === "侍從") cast = ["cedric", "cat", "servant"];
   const active = speakerActor(node);
   if (active && !cast.includes(active)) cast.push(active);
   return [...new Set(cast)];
@@ -2016,8 +2016,8 @@ function renderNode() {
     setSkipMode(false);
     dom.stage.classList.add("has-choices");
     dom.speaker.classList.remove("hidden");
-    dom.speaker.textContent = "塞德里克";
-    dom.line.textContent = "塞德里克的选择。";
+    dom.speaker.textContent = "塞德裡克";
+    dom.line.textContent = "塞德裡克的選擇。";
     renderChoices(node.choices);
     return;
   }
@@ -2109,7 +2109,7 @@ function next() {
   const node = story[state.node];
   if (!node || node.choices) return;
   if (!node.next) {
-    showModal("通关", resultSummary());
+    showModal("通關", resultSummary());
     setAutoMode(false);
     setSkipMode(false);
     return;
@@ -2125,7 +2125,7 @@ function renderChoices(choices) {
     const button = document.createElement("button");
     const enabled = !choice.requires || choice.requires(state.stats, state.flags);
     button.disabled = !enabled;
-    button.textContent = enabled ? choice.label : `${choice.label} · 未解锁`;
+    button.textContent = enabled ? choice.label : `${choice.label} · 未解鎖`;
     button.addEventListener("click", () => {
       clearAutoTimer();
       setAutoMode(false);
@@ -2135,7 +2135,7 @@ function renderChoices(choices) {
       state.choiceLog = state.choiceLog ?? {};
       state.choiceLog[state.node] = choice.label;
       state.node = choice.next;
-      state.history.push({ speaker: "选择", text: choice.label });
+      state.history.push({ speaker: "選擇", text: choice.label });
       playUiTone("choice");
       renderNode();
     });
@@ -2186,23 +2186,23 @@ function continueManagedAdvance() {
 }
 
 function updateStats() {
-  dom.stats.textContent = `亲近 ${state.stats.closeness} · 警戒 ${state.stats.vigilance} · 观察 ${state.stats.observation}`;
+  dom.stats.textContent = `親近 ${state.stats.closeness} · 警戒 ${state.stats.vigilance} · 觀察 ${state.stats.observation}`;
 }
 
 function trimHistory() {
   if (state.history.length > 80) state.history.splice(0, state.history.length - 80);
 }
 
-function saveGame(showToast = true, key = storeKey, title = "已存档") {
+function saveGame(showToast = true, key = storeKey, title = "已存檔") {
   localStorage.setItem(key, JSON.stringify(state));
   if (key === storeKey) dom.continue.disabled = false;
-  if (showToast) showModal(title, "<p>当前进度已保存到浏览器。</p>");
+  if (showToast) showModal(title, "<p>當前進度已儲存到瀏覽器。</p>");
 }
 
-function loadGame(showToast = true, key = storeKey, title = "已读档") {
+function loadGame(showToast = true, key = storeKey, title = "已讀檔") {
   const raw = localStorage.getItem(key);
   if (!raw) {
-    if (showToast) showModal("没有存档", "<p>还没有可读取的存档。</p>");
+    if (showToast) showModal("沒有存檔", "<p>還沒有可讀取的存檔。</p>");
     return false;
   }
   state = JSON.parse(raw);
@@ -2210,26 +2210,26 @@ function loadGame(showToast = true, key = storeKey, title = "已读档") {
   if (showToast) {
     dom.title.classList.add("hidden");
     dom.stage.classList.remove("hidden");
-    showModal(title, "<p>已恢复到保存的位置。</p>");
+    showModal(title, "<p>已恢復到儲存的位置。</p>");
   }
   renderNode();
   return true;
 }
 
 function quickSave() {
-  saveGame(true, quickStoreKey, "快速存档");
+  saveGame(true, quickStoreKey, "快速存檔");
 }
 
 function quickLoad() {
-  loadGame(true, quickStoreKey, "快速读档");
+  loadGame(true, quickStoreKey, "快速讀檔");
 }
 
 function resultSummary() {
-  let route = "双刃之契";
-  if (state.stats.closeness >= 8 && state.stats.vigilance <= 2) route = "掌中猫";
-  if (state.stats.vigilance >= 5) route = "野猫归林";
-  if (state.flags.cold && state.stats.closeness <= 1) route = "笼中鸟";
-  return `<p>大结局：<strong>软爪之约</strong></p><p>当前导向：<strong>${route}</strong></p><p>亲近 ${state.stats.closeness} · 警戒 ${state.stats.vigilance} · 观察 ${state.stats.observation}</p><p>笼门打开后，留下和离开都成了自由。</p>`;
+  let route = "雙刃之契";
+  if (state.stats.closeness >= 8 && state.stats.vigilance <= 2) route = "掌中貓";
+  if (state.stats.vigilance >= 5) route = "野貓歸林";
+  if (state.flags.cold && state.stats.closeness <= 1) route = "籠中鳥";
+  return `<p>大結局：<strong>軟爪之約</strong></p><p>當前導向：<strong>${route}</strong></p><p>親近 ${state.stats.closeness} · 警戒 ${state.stats.vigilance} · 觀察 ${state.stats.observation}</p><p>籠門打開後，留下和離開都成了自由。</p>`;
 }
 
 function showModal(title, html) {
@@ -2247,7 +2247,7 @@ function showHistory() {
     .reverse()
     .map((item) => `<div class="history-line"><strong>${escapeHtml(item.speaker)}</strong><br>${escapeHtml(item.text)}</div>`)
     .join("");
-  showModal("历史", rows || "<p>暂无历史。</p>");
+  showModal("歷史", rows || "<p>暫無歷史。</p>");
 }
 
 function escapeHtml(value) {
@@ -2260,10 +2260,10 @@ function escapeHtml(value) {
 }
 
 function branchStatus(id) {
-  if (state.node === id) return "当前";
-  if (state.choiceLog?.[id]) return "已选择";
-  if (readNodes.has(id)) return "已读到";
-  return "未到达";
+  if (state.node === id) return "當前";
+  if (state.choiceLog?.[id]) return "已選擇";
+  if (readNodes.has(id)) return "已讀到";
+  return "未到達";
 }
 
 function branchMapHtml() {
@@ -2272,14 +2272,14 @@ function branchMapHtml() {
       const node = story[entry.id];
       const selected = state.choiceLog?.[entry.id] ?? "";
       const status = branchStatus(entry.id);
-      const statusClass = status === "未到达" ? "locked" : status === "当前" ? "current" : "read";
+      const statusClass = status === "未到達" ? "locked" : status === "當前" ? "current" : "read";
       const options = (node?.choices ?? [])
         .map((choice) => {
           const selectedClass = selected === choice.label ? " selected" : "";
           return `<span class="branch-option${selectedClass}">${escapeHtml(choice.label)}</span>`;
         })
         .join("");
-      const selectedText = selected ? `<p class="branch-picked">本轮选择：${escapeHtml(selected)}</p>` : "";
+      const selectedText = selected ? `<p class="branch-picked">本輪選擇：${escapeHtml(selected)}</p>` : "";
       return `<article class="branch-card ${statusClass}">
         <div class="branch-card-head">
           <span class="branch-index">${String(index + 1).padStart(2, "0")}</span>
@@ -2294,25 +2294,25 @@ function branchMapHtml() {
     })
     .join("");
   return `<div class="branch-map">
-    <p class="branch-intro">你正在扮演塞德里克。这里按剧情顺序回顾关键选择，只保留玩家真正需要判断的路线节点。</p>
+    <p class="branch-intro">你正在扮演塞德裡克。這裡按劇情順序回顧關鍵選擇，只保留玩家真正需要判斷的路線節點。</p>
     <div class="branch-cards">${cards}</div>
   </div>`;
 }
 
 function showBranchMap() {
-  showModal("路线", branchMapHtml());
+  showModal("路線", branchMapHtml());
 }
 
 function showSettings() {
   showModal(
-    "设置",
+    "設定",
     `<label class="settings-row">文字速度
       <input id="speed-range" type="range" min="4" max="40" value="${settings.speed}" />
     </label>
-    <label class="settings-row">音乐音量
+    <label class="settings-row">音樂音量
       <input id="music-range" type="range" min="0" max="0.5" step="0.01" value="${settings.music}" />
     </label>
-    <p>文字速度数值越小，文字出现越快。音乐会随场景切换。</p>`,
+    <p>文字速度數值越小，文字出現越快。音樂會隨場景切換。</p>`,
   );
   document.querySelector("#speed-range").addEventListener("input", (event) => {
     settings.speed = Number(event.target.value);
